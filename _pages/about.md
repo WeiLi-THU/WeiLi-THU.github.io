@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am **Wei Li**, a Principal Research Scientist at the **Huawei Foundation Model Department**, where I lead the **Multimodal Generation Post-Training Team**. My research focuses on **multimodal generation, reinforcement learning, and efficient foundation models**, with a particular interest in bridging cutting-edge AI research and real-world applications.
+I am **Wei Li**, a Principal Research Scientist at the **Huawei Foundation Model Department**, where I lead the **Multimodal Generation Post-Training Team**. My research focuses on **Multimodal Generation, Reinforcement Learning, and efficient LLMs **, with a particular interest in bridging cutting-edge AI research and real-world applications.
 
 I received my M.S. degree from **Tsinghua University** in 2019, under the joint supervision of Prof. Guoqiang Bai and [Prof. Zhihua Wang](https://www.ime.tsinghua.edu.cn/info/1010/1746.htm) (IEEE Fellow). Since joining Huawei in 2019, I have collaborated closely with [Jie Hu](https://scholar.google.com/citations?user=o-3D3K4AAAAJ&hl=en), [Hanting Chen](https://scholar.google.com/citations?user=wZ9N88gAAAAJ&hl=en), and [Yunhe Wang](https://scholar.google.com/citations?user=isizOkYAAAAJ&hl=en).
 
