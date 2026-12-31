@@ -86,3 +86,62 @@ body:has(.vl-home) .masthead__menu a{font-size:.86em}
 @media (max-width:800px){.vl-hero{grid-template-columns:minmax(0,1fr) 150px;gap:24px}.vl-photo-panel{width:145px}.vl-photo-panel img{width:145px;height:165px}.vl-research-grid{gap:15px}.vl-research-grid article{padding-right:12px}.vl-paper{grid-template-columns:175px minmax(0,1fr);gap:16px}.vl-paper-image{height:110px}}
 @media (max-width:600px){.vl-home{font-size:16px}.vl-hero{grid-template-columns:minmax(0,1fr) 100px;gap:12px;align-items:start;padding-top:2px}.vl-home .vl-hero h1{font-size:37px}.vl-home .vl-position{font-size:16px}.vl-home .vl-affiliation{font-size:13px}.vl-home .vl-lead{font-size:15px}.vl-photo-panel{width:96px;padding-top:4px}.vl-photo-panel img{width:96px;height:116px}.vl-link-row{gap:7px 11px;font-size:12px}.vl-stats{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:13px}.vl-stats>div:nth-child(2){border-right:0}.vl-home .vl-stat-note{text-align:left;font-size:10px}.vl-section{margin-top:30px}.vl-home .vl-section-title h2,.vl-home .vl-join h2{font-size:25px}.vl-section-title{flex-wrap:wrap}.vl-research-grid,.vl-impact-grid,.vl-profile-grid{grid-template-columns:1fr;gap:14px}.vl-research-grid article,.vl-impact-grid article,.vl-profile-grid>div{border-right:0;padding-right:0;padding-bottom:12px;border-bottom:1px solid var(--rule)}.vl-research-grid article:last-child,.vl-impact-grid article:last-child,.vl-profile-grid>div:last-child{border:0;padding-bottom:0}.vl-paper{grid-template-columns:1fr;gap:10px;padding:15px 0}.vl-paper-image{max-width:270px;height:130px}.vl-news li{grid-template-columns:65px 1fr;gap:7px;font-size:14px}.vl-news time{font-size:11px}.vl-join{flex-direction:column;gap:10px}.vl-category{font-size:10px}}
 @media(prefers-reduced-motion:reduce){#main:has(.vl-home){animation:none!important}}
+
+/* Monochrome editorial refinement. Self-hosted typefaces under SIL OFL. */
+@font-face{font-family:"Source Serif 4";src:url("/assets/fonts/source-serif-4.woff2") format("woff2");font-style:normal;font-weight:200 900;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url("/assets/fonts/source-sans-3.woff2") format("woff2");font-style:normal;font-weight:200 900;font-display:swap}
+.vl-home{--ink:#171717;--muted:#444444;--link:#222222;--rule:#d6d6d6;--subtle:#f6f6f6;--paper:#fff;font-family:"Source Serif 4",Georgia,serif;font-size:19px;line-height:1.6;max-width:1060px}
+html[data-theme="dark"] .vl-home{--ink:#eeeeee;--muted:#d4d4d4;--link:#eeeeee;--rule:#666;--subtle:#3b3b3b;--paper:#303030}
+.vl-home h1,.vl-home h2,.vl-home h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;letter-spacing:-.025em}
+body:has(.vl-home) .masthead__menu a{font-family:"Source Sans 3",Arial,sans-serif;font-weight:500;font-size:16px;color:var(--global-text-color)}
+.vl-hero{grid-template-columns:minmax(0,1fr) 175px;gap:44px;padding:10px 0 25px}
+.vl-home .vl-hero h1{font-size:58px;font-weight:600;line-height:1.1;letter-spacing:-.04em;margin-bottom:15px}
+.vl-home .vl-position{font-size:21px;line-height:1.35;font-weight:500}
+.vl-position strong{font-weight:600}
+.vl-home .vl-affiliation{font-family:"Source Sans 3",Arial,sans-serif;font-size:16px;margin:7px 0 15px}
+.vl-home .vl-lead{font-size:19px;line-height:1.6;max-width:780px}
+.vl-photo-panel{width:174px}
+.vl-photo-panel img{width:174px;height:195px}
+.vl-link-row{font-family:"Source Sans 3",Arial,sans-serif;font-size:16px;font-weight:550;gap:8px 23px;margin-top:15px}
+.vl-link-row a{color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--muted)}
+.vl-stats{padding:14px 0}
+.vl-stats strong{font-size:29px;font-weight:650;font-family:"Source Serif 4",Georgia,serif;line-height:1.2}
+.vl-stats span{font-family:"Source Sans 3",Arial,sans-serif;font-size:15px;font-weight:450}
+.vl-home .vl-stat-note{font-family:"Source Sans 3",Arial,sans-serif;font-size:13px}
+.vl-section{margin-top:39px}
+.vl-section-title{padding-bottom:9px;margin-bottom:17px}
+.vl-home .vl-section-title h2,.vl-home .vl-join h2{font-family:"Source Serif 4",Georgia,serif;font-size:33px;font-weight:600}
+.vl-section-link{font:500 15px/1.5 "Source Sans 3",Arial,sans-serif;text-decoration:underline!important;text-underline-offset:3px}
+.vl-news li{grid-template-columns:95px minmax(0,1fr);gap:16px;padding:7px 0;font-size:17px;line-height:1.55}
+.vl-news time{font:550 15px/1.75 "Source Sans 3",Arial,sans-serif;color:var(--ink)}
+.vl-news a,.vl-topic-links a,.vl-impact-grid a,.vl-source a,.vl-profile-grid a{color:var(--ink);text-decoration:underline;text-decoration-color:#a1a1a1;text-underline-offset:2px}
+.vl-news-archive{font:500 15px/1.55 "Source Sans 3",Arial,sans-serif;color:var(--ink)}
+.vl-news-archive .vl-news{font-family:"Source Serif 4",Georgia,serif}
+.vl-home .vl-research-grid h3{font-family:"Source Serif 4",Georgia,serif;font-size:23px;font-weight:600}
+.vl-research-grid p{font-size:17px;line-height:1.55}
+.vl-topic-links{font:550 15px/1.5 "Source Sans 3",Arial,sans-serif}
+.vl-paper{grid-template-columns:230px minmax(0,1fr);gap:24px;padding:22px 0;align-items:start}
+.vl-paper-image{height:140px}
+.vl-paper-content{font-size:16px}
+.vl-paper-meta{font:500 14px/1.45 "Source Sans 3",Arial,sans-serif;margin-bottom:6px}
+.vl-venue{font-weight:650;color:var(--ink)}
+.vl-category{font-size:13px;color:var(--muted)}
+.vl-home .vl-paper h3{font-family:"Source Serif 4",Georgia,serif;font-size:22px;font-weight:650;letter-spacing:-.015em;line-height:1.29;margin-bottom:7px}
+.vl-home .vl-authors{font:400 16px/1.5 "Source Sans 3",Arial,sans-serif;color:var(--muted);margin-bottom:4px}
+.vl-authors strong{font-weight:700}
+.vl-home .vl-role{font:500 14px/1.45 "Source Sans 3",Arial,sans-serif;color:var(--muted);margin:4px 0 5px}
+.vl-home .vl-description{font-size:17px;line-height:1.55;margin:6px 0 8px;color:var(--ink)}
+.vl-paper-links{font:550 15px/1.5 "Source Sans 3",Arial,sans-serif;gap:14px}
+.vl-paper-links a{color:var(--ink);text-decoration:underline;text-decoration-color:#a1a1a1;text-underline-offset:3px}
+.vl-bib{font:500 15px/1.5 "Source Sans 3",Arial,sans-serif}
+.vl-bib summary{color:var(--ink)}
+.vl-bib pre{font-size:13px}
+.vl-home .vl-subhead h3{font-size:25px;font-weight:600}
+.vl-impact-tag{font:550 13px/1.5 "Source Sans 3",Arial,sans-serif;letter-spacing:.02em;color:var(--muted)}
+.vl-home .vl-impact-grid h3,.vl-home .vl-profile-grid h3{font-size:24px;font-weight:600}
+.vl-impact-grid p,.vl-profile-grid p,.vl-profile-grid li,.vl-join p{font-size:17px;line-height:1.6}
+.vl-impact-grid a{font-size:16px}
+.vl-home .vl-source{font:14px/1.5 "Source Sans 3",Arial,sans-serif}
+.vl-join a{font:600 15px/1.5 "Source Sans 3",Arial,sans-serif;text-decoration:underline}
+@media(max-width:800px){.vl-hero{grid-template-columns:minmax(0,1fr) 145px;gap:27px}.vl-photo-panel{width:145px}.vl-photo-panel img{width:145px;height:170px}.vl-paper{grid-template-columns:190px minmax(0,1fr);gap:17px}.vl-paper-image{height:115px}.vl-home .vl-research-grid h3{font-size:21px}}
+@media(max-width:600px){.vl-home{font-size:17px}.vl-hero{grid-template-columns:minmax(0,1fr) 94px;gap:10px;padding-top:5px}.vl-photo-panel{width:94px}.vl-photo-panel img{width:94px;height:110px}.vl-home .vl-hero h1{font-size:44px}.vl-home .vl-position{font-size:18px}.vl-home .vl-affiliation{font-size:15px}.vl-home .vl-lead{font-size:17px}.vl-link-row{font-size:14px;gap:6px 13px}.vl-stats strong{font-size:25px}.vl-stats span{font-size:14px}.vl-home .vl-stat-note{font-size:12px!important}.vl-section{margin-top:31px}.vl-home .vl-section-title h2,.vl-home .vl-join h2{font-size:29px}.vl-news li{grid-template-columns:74px 1fr;gap:8px;font-size:16px}.vl-news time{font-size:13px}.vl-paper{grid-template-columns:1fr;gap:12px;padding:18px 0}.vl-paper-image{max-width:300px;height:143px}.vl-home .vl-paper h3{font-size:21px}.vl-home .vl-authors{font-size:15px}.vl-home .vl-description,.vl-research-grid p,.vl-impact-grid p,.vl-profile-grid p,.vl-profile-grid li{font-size:16px}.vl-category{font-size:12px}}

@@ -24,7 +24,7 @@ repository               : "https://github.com/WeiLi-THU/WeiLi-THU.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Li Wei (李 卫)"
+  name             : "Wei Li"
   pronouns         : # example: "she/her"  
   bio              : "Principal Research Scientist at Huawei Foundation Model Dept."
   location         : "Shanghai, China"

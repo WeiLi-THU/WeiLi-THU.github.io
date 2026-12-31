@@ -15,7 +15,7 @@ redirect_from:
 
 <section class="vl-hero" aria-labelledby="vl-name">
 <div class="vl-intro">
-<h1 id="vl-name">Wei Li <span lang="zh-CN">李卫</span></h1>
+<h1 id="vl-name">Wei Li</h1>
 <p class="vl-position">Principal Research Scientist<br><strong>Multimodal Generation Post-Training Team Lead</strong></p>
 <p class="vl-affiliation">Huawei Foundation Model Department · Shanghai, China</p>
 <p class="vl-lead">My research focuses on multimodal generation, reinforcement learning and efficient foundation models, with an emphasis on translating advances in generative AI into practical, resource-constrained applications.</p>
