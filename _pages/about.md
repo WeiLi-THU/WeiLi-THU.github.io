@@ -2,8 +2,10 @@
 permalink: /
 layout: splash
 title: "Wei Li — Research"
+seo_title: "Wei Li | Huawei Research | Visual Generation & Reinforcement Learning"
+profile_page: true
 author_profile: false
-excerpt: "Principal Research Scientist at Huawei, leading multimodal generation post-training. Research in visual generation, reinforcement learning and efficient foundation models."
+excerpt: "Wei Li is a Principal Research Scientist at Huawei Foundation Model Department in Shanghai, leading multimodal generation post-training and researching visual generation, reinforcement learning, reward modeling, and efficient foundation models."
 redirect_from:
   - /about/
   - /about.html

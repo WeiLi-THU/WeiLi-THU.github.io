@@ -1,0 +1,5 @@
+# Public academic website: search indexing is permitted.
+User-agent: *
+Allow: /
+
+Sitemap: https://weili-thu.github.io/sitemap.xml
