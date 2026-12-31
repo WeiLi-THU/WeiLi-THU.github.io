@@ -190,6 +190,13 @@ exclude:
   - package.json*
   - Rakefile
   - README
+  - README.md
+  - markdown_generator
+  - scripts
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
+  - talkmap_out.ipynb
   - tmp
   - vendor
 keep_files:
