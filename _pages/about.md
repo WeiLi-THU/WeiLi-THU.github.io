@@ -15,15 +15,13 @@ redirect_from:
 
 <section class="vl-hero" aria-labelledby="vl-name">
 <div class="vl-intro">
-<div class="vl-eyebrow"><span class="vl-dot"></span> RESEARCH · ENGINEERING · IMPACT</div>
 <h1 id="vl-name">Wei Li <span lang="zh-CN">李卫</span></h1>
 <p class="vl-position">Principal Research Scientist<br><strong>Multimodal Generation Post-Training Team Lead</strong></p>
 <p class="vl-affiliation">Huawei Foundation Model Department · Shanghai, China</p>
-<p class="vl-mission">Building efficient, aligned and practical generative AI.</p>
-<p class="vl-lead">I lead research on multimodal generation post-training, reinforcement learning and efficient foundation models. My goal is to bridge advances in generative AI with practical, resource-constrained applications.</p>
+<p class="vl-lead">My research focuses on multimodal generation, reinforcement learning and efficient foundation models, with an emphasis on translating advances in generative AI into practical, resource-constrained applications.</p>
 <div class="vl-link-row"><a class="vl-primary" href="https://scholar.google.com/citations?user=_0DYhbcAAAAJ&amp;hl=en">Google Scholar ↗</a><a href="https://github.com/WeiLi-THU">GitHub ↗</a><a href="https://orcid.org/0009-0004-3136-1105">ORCID ↗</a><a href="mailto:l-w16@tsinghua.org.cn">Email</a></div>
 </div>
-<div class="vl-photo-panel"><img src="/images/profile.png" alt="Wei Li" width="230" height="230" fetchpriority="high"><div class="vl-photo-caption">Wei Li · Research Scientist</div></div>
+<div class="vl-photo-panel"><img src="/images/profile.png" alt="Wei Li" width="230" height="230" fetchpriority="high"></div>
 </section>
 
 <div class="vl-stats" aria-label="Research highlights">
@@ -31,17 +29,34 @@ redirect_from:
 </div>
 <p class="vl-stat-note">Citation metrics: <a href="https://scholar.google.com/citations?user=_0DYhbcAAAAJ&amp;hl=en">Google Scholar</a>, snapshot on 28 December 2026.</p>
 
+<section id="news" class="vl-section"><div class="vl-section-title"><div><h2>Recent News</h2></div></div>
+<ul class="vl-news"><li><time>2026.07</time><span>Two papers accepted to ACM Multimedia 2026: <a href="#paper-dspo">DSPO</a> and <a href="#paper-radar">RadAR</a>.</span></li>
+<li><time>2026.06</time><span><a href="#paper-allosr">AlloSR²</a> accepted to ECCV 2026.</span></li>
+<li><time>2026.06</time><span>Virtual Session Chair for the LLM Efficiency track at ACL 2026.</span></li>
+<li><time>2026.05</time><span>Three papers accepted to ICML 2026: <a href="#paper-escot">E-SCOT</a>, <a href="https://openreview.net/pdf?id=pJbip42zR6">CSD</a>, and <a href="https://arxiv.org/abs/2602.08324">Extra-CoT</a>.</span></li>
+<li><time>2026.04</time><span><a href="#paper-dackl">DAC-KL</a> accepted to ACL 2026.</span></li></ul>
+<details class="vl-news-archive"><summary>Earlier news (2021–2025)</summary><ul class="vl-news"><li><time>2025.11</time><span><a href="https://doi.org/10.1109/TIP.2025.3643146">Hi-Mamba</a> accepted to IEEE TIP.</span></li>
+<li><time>2025.05</time><span><a href="#paper-lipt">LIPT</a> accepted to IEEE TIP.</span></li>
+<li><time>2025.01</time><span>One paper accepted to CVPR 2025; three to ICLR 2025, including Spotlight papers <a href="#paper-cbq">CBQ</a> and <a href="#paper-mipkd">MiPKD</a>, and <a href="#paper-augkd">AugKD</a>.</span></li>
+<li><time>2024.11</time><span>Two papers accepted to AAAI 2025: <a href="https://arxiv.org/abs/2406.16531">GIM</a> and <a href="#paper-dckd">DCKD</a>.</span></li>
+<li><time>2024.07</time><span><a href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/01627.pdf">PQ-SAM</a> accepted to ECCV 2024.</span></li>
+<li><time>2024.02</time><span><a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Zhang_Distilling_Semantic_Priors_from_SAM_to_Efficient_Image_Restoration_Models_CVPR_2024_paper.pdf">SAM4IR</a> accepted to CVPR 2024.</span></li>
+<li><time>2023.09</time><span><a href="#paper-genimage">GenImage</a> accepted to NeurIPS 2023 (Datasets and Benchmarks).</span></li>
+<li><time>2023.04</time><span>Winner Award, NTIRE Challenge on Image Denoising at CVPR 2023.</span></li>
+<li><time>2023.02</time><span><a href="#paper-refsr">RefSR-NeRF</a> accepted to CVPR 2023.</span></li>
+<li><time>2021.11</time><span><a href="https://github.com/caolinfeng/OoDHDR-codec">OoDHDR-Codec</a> accepted to AAAI 2022.</span></li></ul></details></section>
+
 <section id="research" class="vl-section">
-<div class="vl-section-title"><div><span class="vl-kicker">01 / RESEARCH</span><h2>Research Focus</h2></div><p>From learning objectives to efficient real-world systems.</p></div>
+<div class="vl-section-title"><div><h2>Research Focus</h2></div></div>
 <div class="vl-research-grid">
-<article><span class="vl-topic-number">01</span><h3>Visual Generation &amp; Alignment</h3><p>Reinforcement learning for image generation and editing, reward modeling, preference optimization and generative restoration.</p><div class="vl-topic-links"><a href="#paper-dspo">DSPO</a><a href="#paper-realsr">RealSR-R1</a><a href="#paper-allosr">AlloSR²</a></div></article>
-<article><span class="vl-topic-number">02</span><h3>Efficient Foundation Models</h3><p>Knowledge distillation, quantization and efficient decoding for language and visual foundation models.</p><div class="vl-topic-links"><a href="#paper-escot">E-SCOT</a><a href="#paper-cbq">CBQ</a><a href="#paper-radar">RadAR</a></div></article>
-<article><span class="vl-topic-number">03</span><h3>On-device Intelligence</h3><p>Latency-aware architectures, compact visual models and intelligent imaging for resource-constrained devices.</p><div class="vl-topic-links"><a href="#paper-lipt">LIPT</a><a href="#paper-dckd">DCKD</a><a href="#paper-mipkd">MiPKD</a></div></article>
+<article><h3>Visual Generation &amp; Alignment</h3><p>Reinforcement learning for image generation and editing, reward modeling, preference optimization and generative restoration.</p><div class="vl-topic-links"><a href="#paper-dspo">DSPO</a><a href="#paper-realsr">RealSR-R1</a><a href="#paper-allosr">AlloSR²</a></div></article>
+<article><h3>Efficient Foundation Models</h3><p>Knowledge distillation, quantization and efficient decoding for language and visual foundation models.</p><div class="vl-topic-links"><a href="#paper-escot">E-SCOT</a><a href="#paper-cbq">CBQ</a><a href="#paper-radar">RadAR</a></div></article>
+<article><h3>On-device Intelligence</h3><p>Latency-aware architectures, compact visual models and intelligent imaging for resource-constrained devices.</p><div class="vl-topic-links"><a href="#paper-lipt">LIPT</a><a href="#paper-dckd">DCKD</a><a href="#paper-mipkd">MiPKD</a></div></article>
 </div>
 </section>
 
 <section id="selected-publications" class="vl-section">
-<div class="vl-section-title"><div><span class="vl-kicker">02 / PUBLICATIONS</span><h2>Featured Research</h2></div><a class="vl-section-link" href="https://scholar.google.com/citations?user=_0DYhbcAAAAJ&amp;hl=en">Full publication list ↗</a></div>
+<div class="vl-section-title"><div><h2>Selected Publications</h2></div><a class="vl-section-link" href="https://scholar.google.com/citations?user=_0DYhbcAAAAJ&amp;hl=en">Full publication list ↗</a></div>
 <div class="vl-feature-grid">
 <article id="paper-dspo" class="vl-paper vl-feature">
 <div class="vl-paper-image"><img src="/images/DSPO.png" alt="DSPO teaser for real-world image super-resolution" loading="lazy" decoding="async"></div>
@@ -63,15 +78,15 @@ redirect_from:
 &#125;</code></pre></details>
 </div>
 </article>
-<article id="paper-realsr" class="vl-paper vl-feature vl-no-media">
-
+<article id="paper-realsr" class="vl-paper vl-feature">
+<div class="vl-paper-image"><img src="/images/realsr-r1.png" alt="RealSR-R1 vision-language reasoning and reward framework (from the authors’ official repository)" loading="lazy" decoding="async"></div>
 <div class="vl-paper-content">
 <div class="vl-paper-meta"><span class="vl-venue">arXiv 2025 · preprint</span><span class="vl-category">Visual generation &amp; alignment</span></div>
 <h3>RealSR-R1: Reinforcement Learning for Real-World Image Super-Resolution with Vision-Language Chain-of-Thought</h3>
 <p class="vl-authors">Junbo Qiao, Miaomiao Cai, <strong>Wei Li</strong>, Xudong Huang, Jie Hu, Xinghao Chen, Shaohui Lin, Hongkai Xiong</p>
 
 <p class="vl-description">Vision-language reasoning and GRPO with multiple rewards for real-world restoration.</p>
-<div class="vl-paper-links"><a href="https://arxiv.org/abs/2506.16796v4">Preprint<span aria-hidden="true"> ↗</span></a></div>
+<div class="vl-paper-links"><a href="https://arxiv.org/abs/2506.16796v4">Preprint<span aria-hidden="true"> ↗</span></a><a href="https://github.com/Junboooo/RealSR-R1">Code<span aria-hidden="true"> ↗</span></a></div>
 <details class="vl-bib"><summary>BibTeX</summary><pre><code>@article&#123;qiao2025realsr,
   title=&#123;RealSR-R1: Reinforcement Learning for Real-World Image Super-Resolution with Vision-Language Chain-of-Thought&#125;,
   author=&#123;Qiao, Junbo and Cai, Miaomiao and Li, Wei and Huang, Xudong and Hu, Jie and Chen, Xinghao and Lin, Shaohui and Xiong, Hongkai&#125;,
@@ -158,7 +173,7 @@ redirect_from:
 </div>
 </article>
 </div>
-<div class="vl-subhead"><h3>More Selected Publications</h3><span>Peer-reviewed work and public preprints</span></div>
+<div class="vl-subhead"><h3>Further Selected Work</h3></div>
 <div class="vl-more-papers"><article id="paper-dackl" class="vl-paper vl-paper-compact">
 <div class="vl-paper-image"><img src="/images/dac-kl.png" alt="Multi-granularity semantic revision method overview" loading="lazy" decoding="async"></div>
 <div class="vl-paper-content">
@@ -250,8 +265,8 @@ redirect_from:
 &#125;</code></pre></details>
 </div>
 </article>
-<article id="paper-dckd" class="vl-paper vl-paper-compact vl-no-media">
-
+<article id="paper-dckd" class="vl-paper vl-paper-compact">
+<div class="vl-paper-image"><img src="/images/dckd.png" alt="DCKD dynamic contrastive regularization and distribution mapping framework (from the authors’ official repository)" loading="lazy" decoding="async"></div>
 <div class="vl-paper-content">
 <div class="vl-paper-meta"><span class="vl-venue">AAAI 2025</span><span class="vl-category">On-device intelligence</span></div>
 <h3>Dynamic Contrastive Knowledge Distillation for Efficient Image Restoration</h3>
@@ -305,7 +320,7 @@ redirect_from:
 </section>
 
 <section id="impact" class="vl-section">
-<div class="vl-section-title"><div><span class="vl-kicker">03 / INDUSTRY IMPACT</span><h2>Research in the Real World</h2></div></div>
+<div class="vl-section-title"><div><h2>Industry Impact</h2></div></div>
 <p class="vl-impact-intro">I have led the development of intelligent imaging algorithms and model-efficiency technologies for generative AI, with innovations deployed across tens of millions of Huawei Pura, Mate and MatePad devices worldwide.</p>
 <div class="vl-impact-grid">
 <article><span class="vl-impact-tag">MATE SERIES · PHOTOGRAPHY</span><h3>Telephoto Fast Capture</h3><p>Dynamic contrastive distillation research in collaboration with East China Normal University supported image restoration for Mate 70 Pro+ telephoto photography.</p><a href="#paper-dckd">Research: DCKD ↗</a></article>
@@ -314,27 +329,10 @@ redirect_from:
 <p class="vl-source">Deployment examples reported by <a href="https://cs.ecnu.edu.cn/4e/92/c24535a741010/page.htm">East China Normal University</a> (January 2026). See <a href="https://github.com/super-SSS/DCKD">DCKD project</a> for an additional public deployment note.</p>
 </section>
 
-<section id="news" class="vl-section"><div class="vl-section-title"><div><span class="vl-kicker">04 / UPDATES</span><h2>Recent News</h2></div></div>
-<ul class="vl-news"><li><time>2026.07</time><span>Two papers accepted to ACM Multimedia 2026: <a href="#paper-dspo">DSPO</a> and <a href="#paper-radar">RadAR</a>.</span></li>
-<li><time>2026.06</time><span><a href="#paper-allosr">AlloSR²</a> accepted to ECCV 2026.</span></li>
-<li><time>2026.06</time><span>Virtual Session Chair for the LLM Efficiency track at ACL 2026.</span></li>
-<li><time>2026.05</time><span>Three papers accepted to ICML 2026: <a href="#paper-escot">E-SCOT</a>, <a href="https://openreview.net/pdf?id=pJbip42zR6">CSD</a>, and <a href="https://arxiv.org/abs/2602.08324">Extra-CoT</a>.</span></li>
-<li><time>2026.04</time><span><a href="#paper-dackl">DAC-KL</a> accepted to ACL 2026.</span></li></ul>
-<details class="vl-news-archive"><summary>Earlier news (2021–2025)</summary><ul class="vl-news"><li><time>2025.11</time><span><a href="https://doi.org/10.1109/TIP.2025.3643146">Hi-Mamba</a> accepted to IEEE TIP.</span></li>
-<li><time>2025.05</time><span><a href="#paper-lipt">LIPT</a> accepted to IEEE TIP.</span></li>
-<li><time>2025.01</time><span>One paper accepted to CVPR 2025; three to ICLR 2025, including Spotlight papers <a href="#paper-cbq">CBQ</a> and <a href="#paper-mipkd">MiPKD</a>, and <a href="#paper-augkd">AugKD</a>.</span></li>
-<li><time>2024.11</time><span>Two papers accepted to AAAI 2025: <a href="https://arxiv.org/abs/2406.16531">GIM</a> and <a href="#paper-dckd">DCKD</a>.</span></li>
-<li><time>2024.07</time><span><a href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/01627.pdf">PQ-SAM</a> accepted to ECCV 2024.</span></li>
-<li><time>2024.02</time><span><a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Zhang_Distilling_Semantic_Priors_from_SAM_to_Efficient_Image_Restoration_Models_CVPR_2024_paper.pdf">SAM4IR</a> accepted to CVPR 2024.</span></li>
-<li><time>2023.09</time><span><a href="#paper-genimage">GenImage</a> accepted to NeurIPS 2023 (Datasets and Benchmarks).</span></li>
-<li><time>2023.04</time><span>Winner Award, NTIRE Challenge on Image Denoising at CVPR 2023.</span></li>
-<li><time>2023.02</time><span><a href="#paper-refsr">RefSR-NeRF</a> accepted to CVPR 2023.</span></li>
-<li><time>2021.11</time><span><a href="https://github.com/caolinfeng/OoDHDR-codec">OoDHDR-Codec</a> accepted to AAAI 2022.</span></li></ul></details></section>
-
 <section id="profile" class="vl-section">
-<div class="vl-section-title"><div><span class="vl-kicker">05 / BACKGROUND</span><h2>Academic Profile</h2></div></div>
-<div class="vl-profile-grid"><div><h3>Career &amp; Education</h3><p><strong>2019–Present</strong><br>Huawei · Principal Research Scientist<br>Multimodal Generation Post-Training Team Lead</p><p><strong>2019</strong><br>M.S., Tsinghua University<br>Co-advised by Prof. Guoqiang Bai and <a href="https://www.ime.tsinghua.edu.cn/info/1010/1746.htm">Prof. Zhihua Wang</a> (IEEE Fellow).</p><p>Since joining Huawei, I have collaborated closely with <a href="https://scholar.google.com/citations?user=o-3D3K4AAAAJ&amp;hl=en">Jie Hu</a>, <a href="https://scholar.google.com/citations?user=wZ9N88gAAAAJ&amp;hl=en">Hanting Chen</a> and <a href="https://scholar.google.com/citations?user=isizOkYAAAAJ&amp;hl=en">Yunhe Wang</a>.</p></div><div><h3>Academic Service &amp; Recognition</h3><ul><li>Virtual Session Chair, ACL 2026 (LLM Efficiency).</li><li>Two ICLR 2025 Spotlight papers.</li><li>Winner Award, NTIRE Image Denoising Challenge at CVPR 2023.</li></ul><p>Publications in ICLR, CVPR, ICML, ACL, ECCV, NeurIPS, IEEE TIP and other leading venues.</p></div></div>
+<div class="vl-section-title"><div><h2>Academic Profile</h2></div></div>
+<div class="vl-profile-grid"><div><h3>Career &amp; Education</h3><p><strong>2019–Present</strong><br>Huawei<br>Current role: Principal Research Scientist; Multimodal Generation Post-Training Team Lead</p><p><strong>2019</strong><br>M.S., Tsinghua University<br>Co-advised by Prof. Guoqiang Bai and <a href="https://www.ime.tsinghua.edu.cn/info/1010/1746.htm">Prof. Zhihua Wang</a> (IEEE Fellow).</p><p>Since joining Huawei, I have collaborated closely with <a href="https://scholar.google.com/citations?user=o-3D3K4AAAAJ&amp;hl=en">Jie Hu</a>, <a href="https://scholar.google.com/citations?user=wZ9N88gAAAAJ&amp;hl=en">Hanting Chen</a> and <a href="https://scholar.google.com/citations?user=isizOkYAAAAJ&amp;hl=en">Yunhe Wang</a>.</p></div><div><h3>Academic Service &amp; Recognition</h3><ul><li>Virtual Session Chair, ACL 2026 (LLM Efficiency).</li><li>Two ICLR 2025 Spotlight papers.</li><li>Winner Award, NTIRE Image Denoising Challenge at CVPR 2023.</li></ul><p>Publications in ICLR, CVPR, ICML, ACL, ECCV, NeurIPS, IEEE TIP and other leading venues.</p></div></div>
 </section>
 
-<section id="join" class="vl-section vl-join"><div><span class="vl-kicker">06 / JOIN US</span><h2>Let's build useful AI.</h2><p>We are seeking talented, self-motivated research interns interested in multimodal generation, reinforcement learning and efficient generative AI. Join us to explore challenging problems, build practical technology and publish impactful research.</p></div><a class="vl-primary" href="mailto:l-w16@tsinghua.org.cn">Get in touch ↗</a></section>
+<section id="join" class="vl-section vl-join"><div><h2>Let's build useful AI.</h2><p>We are seeking talented, self-motivated research interns interested in multimodal generation, reinforcement learning and efficient generative AI. Join us to explore challenging problems, build practical technology and publish impactful research.</p></div><a class="vl-primary" href="mailto:l-w16@tsinghua.org.cn">Contact me by email ↗</a></section>
 </div>

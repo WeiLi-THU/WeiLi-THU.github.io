@@ -1,11 +1,11 @@
 main:
+  - title: "News"
+    url: /#news
   - title: "Research"
     url: /#research
   - title: "Publications"
     url: /#selected-publications
   - title: "Impact"
     url: /#impact
-  - title: "News"
-    url: /#news
   - title: "Join Us"
     url: /#join
