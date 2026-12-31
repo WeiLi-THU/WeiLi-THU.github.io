@@ -57,6 +57,29 @@ redirect_from:
 </div>
 </section>
 
+<section id="impact" class="vl-section">
+<div class="vl-section-title"><div><h2>Industry Impact</h2></div></div>
+<p class="vl-impact-intro">I lead research and development that translates advances in generative AI and efficient foundation models into practical technologies for resource-constrained devices. Our innovations in intelligent imaging and on-device visual intelligence have been deployed across <strong>tens of millions of Huawei devices worldwide</strong>.</p>
+<div class="vl-industry-areas">
+<div><h3>Intelligent Imaging</h3><p>Real-world image restoration, telephoto enhancement, portrait imaging and efficient visual generation.</p></div>
+<div><h3>On-device Generative AI</h3><p>Efficient model architectures and low-latency visual intelligence for interactive creative applications.</p></div>
+</div>
+<div class="vl-industry-heading"><h3>Selected Commercial Products</h3><span>Official product imagery</span></div>
+<div class="vl-product-grid">
+<figure class="vl-product"><a class="vl-product-media" href="https://consumer.huawei.com/cn/phones/pura90-pro-max/" aria-label="Official HUAWEI Pura 90 Series product page"><img src="/images/industry/pura90.jpg" alt="HUAWEI Pura 90 Series, official Huawei product image" loading="lazy" decoding="async"></a><figcaption><a href="https://consumer.huawei.com/cn/phones/pura90-pro-max/">HUAWEI Pura 90 Series <span aria-hidden="true">↗</span></a></figcaption></figure>
+<figure class="vl-product"><a class="vl-product-media" href="https://consumer.huawei.com/cn/phones/pura-x-view/" aria-label="Official HUAWEI Pura X View product page"><img src="/images/industry/pura-x-view.png" alt="HUAWEI Pura X View, official Huawei product image" loading="lazy" decoding="async"></a><figcaption><a href="https://consumer.huawei.com/cn/phones/pura-x-view/">HUAWEI Pura X View <span aria-hidden="true">↗</span></a></figcaption></figure>
+<figure class="vl-product"><a class="vl-product-media" href="https://consumer.huawei.com/cn/phones/mate80-pro-max/" aria-label="Official HUAWEI Mate 80 Series product page"><img src="/images/industry/mate80.jpg" alt="HUAWEI Mate 80 Series, official Huawei product image" loading="lazy" decoding="async"></a><figcaption><a href="https://consumer.huawei.com/cn/phones/mate80-pro-max/">HUAWEI Mate 80 Series <span aria-hidden="true">↗</span></a></figcaption></figure>
+<figure class="vl-product"><a class="vl-product-media" href="https://consumer.huawei.com/cn/phones/pura80-ultra/" aria-label="Official HUAWEI Pura 80 Series product page"><img src="/images/industry/pura80.jpg" alt="HUAWEI Pura 80 Series, official Huawei product image" loading="lazy" decoding="async"></a><figcaption><a href="https://consumer.huawei.com/cn/phones/pura80-ultra/">HUAWEI Pura 80 Series <span aria-hidden="true">↗</span></a></figcaption></figure>
+<figure class="vl-product"><a class="vl-product-media" href="https://consumer.huawei.com/cn/phones/pura-x/" aria-label="Official HUAWEI Pura X Series product page"><img src="/images/industry/pura-x.jpg" alt="HUAWEI Pura X Series, official Huawei product image" loading="lazy" decoding="async"></a><figcaption><a href="https://consumer.huawei.com/cn/phones/pura-x/">HUAWEI Pura X Series <span aria-hidden="true">↗</span></a></figcaption></figure>
+<figure class="vl-product"><a class="vl-product-media" href="https://consumer.huawei.com/cn/support/phones/mate70/" aria-label="Official HUAWEI Mate 70 Series product page"><img src="/images/industry/mate70.jpg" alt="HUAWEI Mate 70 Series, official Huawei product image" loading="lazy" decoding="async"></a><figcaption><a href="https://consumer.huawei.com/cn/support/phones/mate70/">HUAWEI Mate 70 Series <span aria-hidden="true">↗</span></a></figcaption></figure>
+</div>
+<figure class="vl-product-feature">
+<a class="vl-product-media" href="https://consumer.huawei.com/uk/tablets/matepad-pro-12-2-2024/" aria-label="Official HUAWEI MatePad Pro product page"><img src="/images/industry/gopaint.jpg" alt="Huawei promotional image of an artist using GoPaint on a MatePad Pro" loading="lazy" decoding="async"></a>
+<figcaption><h3>HUAWEI MatePad Pro</h3><p>GoPaint, Huawei's digital painting application.</p><a href="https://consumer.huawei.com/cn/mobileservices/gopaint/">Explore GoPaint ↗</a></figcaption>
+</figure>
+<p class="vl-source">Product images courtesy of Huawei. Links lead to official public product and application pages.</p>
+</section>
+
 <section id="selected-publications" class="vl-section">
 <div class="vl-section-title"><div><h2>Selected Publications</h2></div><a class="vl-section-link" href="https://scholar.google.com/citations?user=_0DYhbcAAAAJ&amp;hl=en">Full publication list ↗</a></div>
 <div class="vl-feature-grid">
@@ -319,16 +342,6 @@ redirect_from:
 &#125;</code></pre></details>
 </div>
 </article></div>
-</section>
-
-<section id="impact" class="vl-section">
-<div class="vl-section-title"><div><h2>Industry Impact</h2></div></div>
-<p class="vl-impact-intro">I have led the development of intelligent imaging algorithms and model-efficiency technologies for generative AI, with innovations deployed across tens of millions of Huawei Pura, Mate and MatePad devices worldwide.</p>
-<div class="vl-impact-grid">
-<article><span class="vl-impact-tag">MATE SERIES · PHOTOGRAPHY</span><h3>Telephoto Fast Capture</h3><p>Dynamic contrastive distillation research in collaboration with East China Normal University supported image restoration for Mate 70 Pro+ telephoto photography.</p><a href="#paper-dckd">Research: DCKD ↗</a></article>
-<article><span class="vl-impact-tag">MATEPAD · ON-DEVICE GENERATION</span><h3>GoPaint Portrait Sketches</h3><p>Latency-aware Transformer research from the collaboration supported portrait-sketch generation in Huawei GoPaint for MatePad Pro/Air.</p><a href="#paper-lipt">Research: LIPT ↗</a></article>
-</div>
-<p class="vl-source">Deployment examples reported by <a href="https://cs.ecnu.edu.cn/4e/92/c24535a741010/page.htm">East China Normal University</a> (January 2026). See <a href="https://github.com/super-SSS/DCKD">DCKD project</a> for an additional public deployment note.</p>
 </section>
 
 <section id="profile" class="vl-section">

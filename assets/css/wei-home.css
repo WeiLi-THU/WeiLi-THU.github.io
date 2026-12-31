@@ -145,3 +145,25 @@ body:has(.vl-home) .masthead__menu a{font-family:"Source Sans 3",Arial,sans-seri
 .vl-join a{font:600 15px/1.5 "Source Sans 3",Arial,sans-serif;text-decoration:underline}
 @media(max-width:800px){.vl-hero{grid-template-columns:minmax(0,1fr) 145px;gap:27px}.vl-photo-panel{width:145px}.vl-photo-panel img{width:145px;height:170px}.vl-paper{grid-template-columns:190px minmax(0,1fr);gap:17px}.vl-paper-image{height:115px}.vl-home .vl-research-grid h3{font-size:21px}}
 @media(max-width:600px){.vl-home{font-size:17px}.vl-hero{grid-template-columns:minmax(0,1fr) 94px;gap:10px;padding-top:5px}.vl-photo-panel{width:94px}.vl-photo-panel img{width:94px;height:110px}.vl-home .vl-hero h1{font-size:44px}.vl-home .vl-position{font-size:18px}.vl-home .vl-affiliation{font-size:15px}.vl-home .vl-lead{font-size:17px}.vl-link-row{font-size:14px;gap:6px 13px}.vl-stats strong{font-size:25px}.vl-stats span{font-size:14px}.vl-home .vl-stat-note{font-size:12px!important}.vl-section{margin-top:31px}.vl-home .vl-section-title h2,.vl-home .vl-join h2{font-size:29px}.vl-news li{grid-template-columns:74px 1fr;gap:8px;font-size:16px}.vl-news time{font-size:13px}.vl-paper{grid-template-columns:1fr;gap:12px;padding:18px 0}.vl-paper-image{max-width:300px;height:143px}.vl-home .vl-paper h3{font-size:21px}.vl-home .vl-authors{font-size:15px}.vl-home .vl-description,.vl-research-grid p,.vl-impact-grid p,.vl-profile-grid p,.vl-profile-grid li{font-size:16px}.vl-category{font-size:12px}}
+
+/* Editorial product gallery: public industrial portfolio, separate from papers. */
+.vl-industry-areas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:19px 0 24px}
+.vl-industry-areas>div{border-left:2px solid var(--rule);padding-left:16px}
+.vl-home .vl-industry-areas h3{font-size:22px;line-height:1.3;margin-bottom:5px}
+.vl-industry-areas p{font-size:17px;line-height:1.55;color:var(--muted)}
+.vl-industry-heading{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 12px}
+.vl-home .vl-industry-heading h3{font-size:23px}
+.vl-industry-heading span{font:14px/1.4 "Source Sans 3",Arial,sans-serif;color:var(--muted)}
+.vl-product-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 18px}
+.vl-home .vl-product,.vl-home .vl-product-feature{margin:0;min-width:0}
+.vl-home .vl-product-media{display:block;aspect-ratio:2/1;width:100%;overflow:hidden;background:#fff;border:1px solid var(--rule)}
+.vl-product-media img{display:block;width:100%;height:100%;object-fit:contain;margin:0}
+.vl-home .vl-product figcaption{font:550 15px/1.4 "Source Sans 3",Arial,sans-serif;color:var(--ink);padding:8px 0 0;text-align:center}
+.vl-product figcaption a,.vl-product-feature figcaption a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
+.vl-home .vl-product-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.05fr);gap:20px;align-items:center;margin-top:23px;padding-top:20px;border-top:1px solid var(--rule)}
+.vl-home .vl-product-feature .vl-product-media{aspect-ratio:16/9}
+.vl-home .vl-product-feature figcaption{margin:0;padding:0}
+.vl-home .vl-product-feature h3{font-size:23px;margin-bottom:6px}
+.vl-product-feature p{color:var(--muted);font-size:17px;line-height:1.5;margin-bottom:6px}
+.vl-product-feature figcaption a{font:550 16px/1.5 "Source Sans 3",Arial,sans-serif}
+@media(max-width:600px){.vl-industry-areas{grid-template-columns:1fr;gap:14px}.vl-home .vl-industry-areas h3{font-size:21px}.vl-industry-areas p{font-size:16px}.vl-industry-heading{flex-wrap:wrap;gap:4px}.vl-product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 10px}.vl-home .vl-product figcaption{font-size:14px}.vl-home .vl-product-feature{grid-template-columns:1fr;gap:10px}.vl-home .vl-product-feature .vl-product-media{max-width:420px}.vl-home .vl-product-feature h3{font-size:21px}}
