@@ -11,7 +11,7 @@ redirect_from:
   - /about.html
 ---
 
-<link rel="stylesheet" href="/assets/css/wei-home.css?v=20270101-spotlight">
+<link rel="stylesheet" href="/assets/css/wei-home.css?v=20270102-smart-port">
 
 <div class="vl-home" id="about">
 
@@ -79,9 +79,16 @@ redirect_from:
 <article class="vl-enterprise-case" aria-labelledby="vl-smart-port-title" id="smart-port">
 <div class="vl-enterprise-kicker">ENTERPRISE AI · COMMERCIAL DEPLOYMENT</div>
 <h3 id="vl-smart-port-title">Smart Customs &amp; Land Ports</h3>
+<div class="vl-enterprise-layout"><div class="vl-enterprise-copy">
 <p>I led the optimization and iterative delivery of two computer vision capabilities for Huawei's 5G-enabled smart customs inspection solution: fine-grained trademark detection and matching, and hazardous-goods label recognition. Through customer-driven refinement, our team improved recognition accuracy and efficiency under real-world operating conditions.</p>
 <p>The technologies were deployed at multiple customs ports in China and overseas, supporting more efficient cargo inspection and demonstrating the practical value of AI in international trade and logistics.</p>
 <div class="vl-enterprise-links"><a href="https://e.huawei.com/en/industries/customs-and-port">Huawei Smart Land Port Solution ↗</a><a href="https://e.huawei.com/cn/news/ebg/2022/huawei-smart-harbour-smart-port">Official solution launch ↗</a></div>
+</div>
+<aside class="vl-enterprise-gallery" aria-label="Public smart customs application imagery">
+<figure><a href="https://www.kunming.cn/news/c/2026-05-25/14043919.shtml"><img src="/images/industry/smart-port-inspection.jpg" alt="Customs officers using a handheld device to inspect cargo labels at Mohan railway port" width="1000" height="750" loading="lazy" decoding="async"></a><figcaption>5G-assisted cargo inspection · <a href="https://www.kunming.cn/news/c/2026-05-25/14043919.shtml">Kunming Daily / Kunming Information Hub ↗</a></figcaption></figure>
+<figure><a href="https://www.huawei.com/en/media-center/transform/21/11-mohan-land-port"><img src="/images/industry/smart-port-mohan.jpg" alt="Aerial view of Mohan highway port, illustrated in Huawei's public smart land port case study" width="768" height="480" loading="lazy" decoding="async"></a><figcaption>Smart land port · <a href="https://www.huawei.com/en/media-center/transform/21/11-mohan-land-port">Huawei ↗</a></figcaption></figure>
+</aside>
+</div>
 </article>
 </section>
 
