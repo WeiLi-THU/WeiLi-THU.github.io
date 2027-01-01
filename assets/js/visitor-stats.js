@@ -28,7 +28,7 @@
         const marker = document.createElementNS(ns,'circle');
         marker.setAttribute('cx',p.x);
         marker.setAttribute('cy',p.y);
-        marker.setAttribute('r',Math.min(13,3.8+Math.log2(n+1)*1.65));
+        marker.setAttribute('r',Math.min(10,2.8+Math.log2(n+1)*1.25));
         marker.setAttribute('class','vl-vis-map-marker');
         const title = document.createElementNS(ns,'title');
         title.textContent = p.name + ': ' + fmt.format(n) + ' visits';

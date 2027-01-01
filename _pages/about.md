@@ -11,7 +11,7 @@ redirect_from:
   - /about.html
 ---
 
-<link rel="stylesheet" href="/assets/css/wei-home.css?v=20270101-outline2">
+<link rel="stylesheet" href="/assets/css/wei-home.css?v=20270101-orange">
 
 <div class="vl-home" id="about">
 
@@ -368,10 +368,10 @@ redirect_from:
 <a class="vl-map-link" href="https://s05.flagcounter.com/gmap/KAoL/" rel="noopener noreferrer" aria-label="Open interactive visitor map">
 <svg class="vl-world-map" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="World outline with dots indicating visitor countries or regions">
 <image href="/images/world-outline.svg" width="800" height="400"/>
-<g id="vl-visitor-markers"><circle class="vl-vis-map-marker" cx="624.91" cy="196.01" r="8.1"><title>Singapore: 5 visits</title></circle></g>
+<g id="vl-visitor-markers"><circle class="vl-vis-map-marker" cx="624.91" cy="196.01" r="6.0"><title>Singapore: 5 visits</title></circle></g>
 </svg></a>
 <figcaption><span><span id="vl-map-summary">1 country or region · 5 tracked visits</span><br>Map: <a href="https://www.naturalearthdata.com/">Natural Earth</a> · <a href="https://s05.flagcounter.com/gmap/KAoL/" rel="noopener noreferrer">Interactive map ↗</a></span><a class="vl-pageview-counter" href="https://s05.flagcounter.com/more30/KAoL/" rel="noopener noreferrer"><img src="https://s05.flagcounter.com/mini/KAoL/bg_FFFFFF/txt_000000/border_FFFFFF/flags_0/" alt="Current tracked pageviews" width="160" height="20" decoding="async" referrerpolicy="no-referrer"></a></figcaption>
 </figure>
 </section>
-<script src="/assets/js/visitor-stats.js?v=20270101-outline" defer></script>
+<script src="/assets/js/visitor-stats.js?v=20270101-orange" defer></script>
 </div>
