@@ -205,3 +205,7 @@ html[data-theme="dark"] .vl-vis-map-marker{fill:#e88737;stroke:#222}
 .vl-home .vl-news time{font-size:17px;line-height:1.55}
 .vl-home .vl-topic-links{font-size:18px}
 @media(max-width:600px){.vl-home .vl-link-row{font-size:17px}.vl-home .vl-news time{font-size:15px}.vl-home .vl-topic-links{font-size:17px}}
+
+/* Current affiliation and educational background in the profile header. */
+.vl-home .vl-affiliation{font-size:18px;line-height:1.45}
+@media(max-width:600px){.vl-home .vl-affiliation{font-size:17px}}

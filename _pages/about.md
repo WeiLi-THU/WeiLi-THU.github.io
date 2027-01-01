@@ -11,7 +11,7 @@ redirect_from:
   - /about.html
 ---
 
-<link rel="stylesheet" href="/assets/css/wei-home.css?v=20270101-readable">
+<link rel="stylesheet" href="/assets/css/wei-home.css?v=20270101-affiliation">
 
 <div class="vl-home" id="about">
 
@@ -19,7 +19,7 @@ redirect_from:
 <div class="vl-intro">
 <h1 id="vl-name">Wei Li</h1>
 <p class="vl-position">Principal Research Scientist<br><strong>Multimodal Generation Post-Training Team Lead</strong></p>
-<p class="vl-affiliation">Huawei Foundation Model Department · Shanghai, China</p>
+<p class="vl-affiliation">Huawei Foundation Model Department · Shanghai, China · Tsinghua University (M.S., 2019)</p>
 <p class="vl-lead">My research focuses on multimodal generation, reinforcement learning and efficient foundation models, with an emphasis on translating advances in generative AI into practical, resource-constrained applications.</p>
 <div class="vl-link-row"><a class="vl-primary" href="https://scholar.google.com/citations?user=_0DYhbcAAAAJ&amp;hl=en">Google Scholar ↗</a><a href="https://github.com/WeiLi-THU">GitHub ↗</a><a href="https://orcid.org/0009-0004-3136-1105">ORCID ↗</a><a href="mailto:l-w16@tsinghua.org.cn">Email</a></div>
 </div>
