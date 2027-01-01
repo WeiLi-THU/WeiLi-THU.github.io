@@ -199,3 +199,9 @@ body:has(.vl-home) .masthead__menu a{font-family:"Source Sans 3",Arial,sans-seri
 html[data-theme="dark"] .vl-world-map image{filter:invert(.88)}
 html[data-theme="dark"] .vl-vis-map-marker{fill:#e88737;stroke:#222}
 @media(max-width:650px){.vl-home .vl-visitors{grid-template-columns:1fr;gap:15px}.vl-home .vl-visitors h2{font-size:23px}.vl-visitor-metric strong{font-size:38px}}
+
+/* Increase the three compact text groups without changing page hierarchy. */
+.vl-home .vl-link-row{font-size:19px}
+.vl-home .vl-news time{font-size:17px;line-height:1.55}
+.vl-home .vl-topic-links{font-size:18px}
+@media(max-width:600px){.vl-home .vl-link-row{font-size:17px}.vl-home .vl-news time{font-size:15px}.vl-home .vl-topic-links{font-size:17px}}
