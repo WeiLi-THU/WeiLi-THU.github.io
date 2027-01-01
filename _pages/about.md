@@ -40,9 +40,9 @@ redirect_from:
 <details class="vl-news-archive"><summary>Earlier news (2021–2025)</summary><ul class="vl-news"><li><time>2025.11</time><span><a href="https://doi.org/10.1109/TIP.2025.3643146">Hi-Mamba</a> accepted to IEEE TIP.</span></li>
 <li><time>2025.05</time><span><a href="#paper-lipt">LIPT</a> accepted to IEEE TIP.</span></li>
 <li><time>2025.01</time><span>One paper accepted to CVPR 2025; three to ICLR 2025, including Spotlight papers <a href="#paper-cbq">CBQ</a> and <a href="#paper-mipkd">MiPKD</a>, and <a href="#paper-augkd">AugKD</a>.</span></li>
-<li><time>2024.11</time><span>Two papers accepted to AAAI 2025: <a href="https://arxiv.org/abs/2406.16531">GIM</a> and <a href="#paper-dckd">DCKD</a>.</span></li>
+<li><time>2024.11</time><span>Two papers accepted to AAAI 2025: <a href="#paper-gim">GIM</a> and <a href="#paper-dckd">DCKD</a>.</span></li>
 <li><time>2024.07</time><span><a href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/01627.pdf">PQ-SAM</a> accepted to ECCV 2024.</span></li>
-<li><time>2024.02</time><span><a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Zhang_Distilling_Semantic_Priors_from_SAM_to_Efficient_Image_Restoration_Models_CVPR_2024_paper.pdf">SAM4IR</a> accepted to CVPR 2024.</span></li>
+<li><time>2024.02</time><span><a href="#paper-sam4ir">SAM4IR</a> accepted to CVPR 2024.</span></li>
 <li><time>2023.09</time><span><a href="#paper-genimage">GenImage</a> accepted to NeurIPS 2023 (Datasets and Benchmarks).</span></li>
 <li><time>2023.04</time><span>Winner Award, NTIRE Challenge on Image Denoising at CVPR 2023.</span></li>
 <li><time>2023.02</time><span><a href="#paper-refsr">RefSR-NeRF</a> accepted to CVPR 2023.</span></li>
@@ -51,9 +51,9 @@ redirect_from:
 <section id="research" class="vl-section">
 <div class="vl-section-title"><div><h2>Research Focus</h2></div></div>
 <div class="vl-research-grid">
-<article><h3>Visual Generation &amp; Alignment</h3><p>Reinforcement learning for image generation and editing, reward modeling, preference optimization and generative restoration.</p><div class="vl-topic-links"><a href="#paper-dspo">DSPO</a><a href="#paper-realsr">RealSR-R1</a><a href="#paper-allosr">AlloSR²</a></div></article>
-<article><h3>Efficient Foundation Models</h3><p>Knowledge distillation, quantization and efficient decoding for language and visual foundation models.</p><div class="vl-topic-links"><a href="#paper-escot">E-SCOT</a><a href="#paper-cbq">CBQ</a><a href="#paper-radar">RadAR</a></div></article>
-<article><h3>On-device Intelligence</h3><p>Latency-aware architectures, compact visual models and intelligent imaging for resource-constrained devices.</p><div class="vl-topic-links"><a href="#paper-lipt">LIPT</a><a href="#paper-dckd">DCKD</a><a href="#paper-mipkd">MiPKD</a></div></article>
+<article><h3>Visual Generation &amp; Post-Training</h3><p>Reinforcement learning, reward modeling and preference optimization for image generation and editing, alongside generative flows and autoregressive visual generation.</p><div class="vl-topic-links"><a href="#paper-dspo">DSPO</a><a href="#paper-allosr">AlloSR²</a><a href="#paper-radar">RadAR</a></div></article>
+<article><h3>Efficient Foundation Models</h3><p>Cross-tokenizer and semantic knowledge distillation, low-bit quantization and efficient inference for foundation models.</p><div class="vl-topic-links"><a href="#paper-escot">E-SCOT</a><a href="#paper-cbq">CBQ</a><a href="#paper-dackl">DAC-KL</a></div></article>
+<article><h3>On-device Intelligence</h3><p>Latency-aware architectures, multi-granularity knowledge distillation and semantic knowledge transfer for resource-constrained visual intelligence.</p><div class="vl-topic-links"><a href="#paper-lipt">LIPT</a><a href="#paper-mipkd">MiPKD</a><a href="#paper-sam4ir">SAM4IR</a></div></article>
 </div>
 </section>
 
@@ -97,7 +97,7 @@ redirect_from:
 <article id="paper-dspo" class="vl-paper vl-feature">
 <div class="vl-paper-image"><img src="/images/DSPO.png" alt="DSPO teaser for real-world image super-resolution" loading="lazy" decoding="async"></div>
 <div class="vl-paper-content">
-<div class="vl-paper-meta"><span class="vl-venue">ACM Multimedia 2026</span><span class="vl-category">Visual generation &amp; alignment</span></div>
+<div class="vl-paper-meta"><span class="vl-venue">ACM Multimedia 2026</span><span class="vl-category">Visual generation &amp; post-training</span></div>
 <h3>DSPO: Direct Semantic Preference Optimization for Real-World Image Super-Resolution</h3>
 <p class="vl-authors">Miaomiao Cai<sup>*</sup>, Simiao Li<sup>*</sup>, <strong>Wei Li</strong><sup>&dagger;</sup>, Xudong Huang, Hanting Chen, Jie Hu, Yunhe Wang<sup>&dagger;</sup></p>
 <p class="vl-role">Equal contribution (*) · Corresponding authors (†)</p>
@@ -111,6 +111,26 @@ redirect_from:
   pages = &#123;95--104&#125;,
   doi = &#123;10.1145/3767308.3835421&#125;,
   url = &#123;https://doi.org/10.1145/3767308.3835421&#125;
+&#125;</code></pre></details>
+</div>
+</article>
+<article id="paper-escot" class="vl-paper vl-feature">
+<div class="vl-paper-image"><img src="/images/ES-COT.png" alt="E-SCOT Teaser for Cross-Tokenizer Knowledge Distillation" loading="lazy" decoding="async"></div>
+<div class="vl-paper-content">
+<div class="vl-paper-meta"><span class="vl-venue">ICML 2026</span><span class="vl-category">Efficient foundation models</span></div>
+<h3>Entropy-aware Span-Constrained Optimal Transport for Robust Cross-Tokenizer Knowledge Distillation</h3>
+<p class="vl-authors">Zhi-Ping Liu, Simiao Li, <strong>Wei Li</strong>, Hanting Chen, Jie Hu, Hua-Lei Yin, Xinghao Chen</p>
+<p class="vl-role">Project leader</p>
+<p class="vl-description">Entropy-adaptive cross-tokenizer distillation via sparse optimal transport.</p>
+<div class="vl-paper-links"><a href="https://proceedings.mlr.press/v306/liu26bw.html">Paper<span aria-hidden="true"> ↗</span></a><a href="https://openreview.net/pdf?id=ci0YXenfYe">PDF<span aria-hidden="true"> ↗</span></a></div>
+<details class="vl-bib"><summary>BibTeX</summary><pre><code>@inproceedings&#123;liu2026entropy,
+  title=&#123;Entropy-aware Span-Constrained Optimal Transport for Robust Cross-Tokenizer Knowledge Distillation&#125;,
+  author=&#123;Liu, Zhi-Ping and Li, Simiao and Li, Wei and Chen, Hanting and Hu, Jie and Yin, Hua-Lei and Chen, Xinghao&#125;,
+  booktitle=&#123;Proceedings of the 43rd International Conference on Machine Learning&#125;,
+  year=&#123;2026&#125;,
+  volume=&#123;306&#125;,
+  pages=&#123;77188--77201&#125;,
+  url=&#123;https://proceedings.mlr.press/v306/liu26bw.html&#125;
 &#125;</code></pre></details>
 </div>
 </article>
@@ -148,30 +168,10 @@ redirect_from:
 &#125;</code></pre></details>
 </div>
 </article>
-<article id="paper-escot" class="vl-paper vl-feature">
-<div class="vl-paper-image"><img src="/images/ES-COT.png" alt="E-SCOT Teaser for Cross-Tokenizer Knowledge Distillation" loading="lazy" decoding="async"></div>
-<div class="vl-paper-content">
-<div class="vl-paper-meta"><span class="vl-venue">ICML 2026</span><span class="vl-category">Efficient foundation models</span></div>
-<h3>Entropy-aware Span-Constrained Optimal Transport for Robust Cross-Tokenizer Knowledge Distillation</h3>
-<p class="vl-authors">Zhi-Ping Liu, Simiao Li, <strong>Wei Li</strong>, Hanting Chen, Jie Hu, Hua-Lei Yin, Xinghao Chen</p>
-<p class="vl-role">Project leader</p>
-<p class="vl-description">Entropy-adaptive cross-tokenizer distillation via sparse optimal transport.</p>
-<div class="vl-paper-links"><a href="https://proceedings.mlr.press/v306/liu26bw.html">Paper<span aria-hidden="true"> ↗</span></a><a href="https://openreview.net/pdf?id=ci0YXenfYe">PDF<span aria-hidden="true"> ↗</span></a></div>
-<details class="vl-bib"><summary>BibTeX</summary><pre><code>@inproceedings&#123;liu2026entropy,
-  title=&#123;Entropy-aware Span-Constrained Optimal Transport for Robust Cross-Tokenizer Knowledge Distillation&#125;,
-  author=&#123;Liu, Zhi-Ping and Li, Simiao and Li, Wei and Chen, Hanting and Hu, Jie and Yin, Hua-Lei and Chen, Xinghao&#125;,
-  booktitle=&#123;Proceedings of the 43rd International Conference on Machine Learning&#125;,
-  year=&#123;2026&#125;,
-  volume=&#123;306&#125;,
-  pages=&#123;77188--77201&#125;,
-  url=&#123;https://proceedings.mlr.press/v306/liu26bw.html&#125;
-&#125;</code></pre></details>
-</div>
-</article>
 <article id="paper-radar" class="vl-paper vl-feature">
 <div class="vl-paper-image"><img src="/images/radar.jpg" alt="RadAR radial-parallel autoregressive generation and nested attention, Figure 3 from the authors’ arXiv preprint (CC BY 4.0)" loading="lazy" decoding="async"></div>
 <div class="vl-paper-content">
-<div class="vl-paper-meta"><span class="vl-venue">ACM Multimedia 2026</span><span class="vl-category">Efficient foundation models</span></div>
+<div class="vl-paper-meta"><span class="vl-venue">ACM Multimedia 2026</span><span class="vl-category">Visual generation &amp; post-training</span></div>
 <h3>RadAR: Accelerating Autoregressive Visual Generation with Radial Decoding</h3>
 <p class="vl-authors">Siyang Wang, Hanting Li, <strong>Wei Li</strong>, Jie Hu, Xinghao Chen, Jie Huang, Feng Zhao</p>
 
@@ -189,7 +189,7 @@ redirect_from:
 <article id="paper-genimage" class="vl-paper vl-feature">
 <div class="vl-paper-image"><img src="/images/genimage.jpg" alt="GenImage dataset examples comparing real ImageNet images with images from eight generators (official project visualization)" loading="lazy" decoding="async"></div>
 <div class="vl-paper-content">
-<div class="vl-paper-meta"><span class="vl-venue">NeurIPS 2023 · Datasets and Benchmarks</span><span class="vl-category">Visual generation &amp; alignment</span></div>
+<div class="vl-paper-meta"><span class="vl-venue">NeurIPS 2023 · Datasets and Benchmarks</span><span class="vl-category">Generative AI evaluation &amp; trustworthiness</span></div>
 <h3>GenImage: A Million-Scale Benchmark for Detecting AI-Generated Image</h3>
 <p class="vl-authors">Mingjian Zhu, Hanting Chen, Qiangyu Yan, Xudong Huang, Guanyu Lin, <strong>Wei Li</strong>, Zhijun Tu, Hailin Hu, Jie Hu, Yunhe Wang</p>
 
@@ -200,6 +200,41 @@ redirect_from:
   author=&#123;Zhu, Mingjian and Chen, Hanting and Yan, Qiangyu and Huang, Xudong and Lin, Guanyu and Li, Wei and Tu, Zhijun and Hu, Hailin and Hu, Jie and Wang, Yunhe&#125;,
   booktitle=&#123;Advances in Neural Information Processing Systems&#125;,
   volume=&#123;36&#125;,
+  year=&#123;2023&#125;
+&#125;</code></pre></details>
+</div>
+</article>
+<article id="paper-gim" class="vl-paper vl-feature">
+<div class="vl-paper-image"><img src="/images/gim.jpg" alt="GIM dataset examples of original images, tampering masks and generative manipulations (Figure 1, authors’ preprint, CC BY 4.0)" loading="lazy" decoding="async"></div>
+<div class="vl-paper-content">
+<div class="vl-paper-meta"><span class="vl-venue">AAAI 2025</span><span class="vl-category">Generative AI evaluation &amp; trustworthiness</span></div>
+<h3>GIM: A Million-scale Benchmark for Generative Image Manipulation Detection and Localization</h3>
+<p class="vl-authors">Yirui Chen, Xudong Huang, Quan Zhang, <strong>Wei Li</strong>, Mingjian Zhu, Qiangyu Yan, Simiao Li, Hanting Chen, Hailin Hu, Jie Yang, Wei Liu, Jie Hu</p>
+<p class="vl-role">Project leader</p>
+<p class="vl-description">A million-scale dataset and benchmark for detecting and localizing generative image manipulations.</p>
+<div class="vl-paper-links"><a href="https://doi.org/10.1609/aaai.v39i2.32231">Paper<span aria-hidden="true"> ↗</span></a><a href="https://arxiv.org/abs/2406.16531">Preprint<span aria-hidden="true"> ↗</span></a></div>
+<details class="vl-bib"><summary>BibTeX</summary><pre><code>@inproceedings&#123;chen2025gim,
+  title=&#123;GIM: A Million-scale Benchmark for Generative Image Manipulation Detection and Localization&#125;,
+  author=&#123;Chen, Yirui and Huang, Xudong and Zhang, Quan and Li, Wei and Zhu, Mingjian and Yan, Qiangyu and Li, Simiao and Chen, Hanting and Hu, Hailin and Yang, Jie and Liu, Wei and Hu, Jie&#125;,
+  booktitle=&#123;Proceedings of the AAAI Conference on Artificial Intelligence&#125;,
+  year=&#123;2025&#125;,
+  doi=&#123;10.1609/aaai.v39i2.32231&#125;
+&#125;</code></pre></details>
+</div>
+</article>
+<article id="paper-refsr" class="vl-paper vl-feature">
+<div class="vl-paper-image"><img src="/images/refsr-nerf.png" alt="RefSR-NeRF Teaser" loading="lazy" decoding="async"></div>
+<div class="vl-paper-content">
+<div class="vl-paper-meta"><span class="vl-venue">CVPR 2023</span><span class="vl-category">Visual generation &amp; post-training</span></div>
+<h3>RefSR-NeRF: Towards High Fidelity and Super Resolution View Synthesis</h3>
+<p class="vl-authors">Xudong Huang, <strong>Wei Li</strong>, Jie Hu, Hanting Chen, Yunhe Wang</p>
+<p class="vl-role">Project leader · Co-first author</p>
+<p class="vl-description">Reference-guided high-fidelity novel-view synthesis and super-resolution.</p>
+<div class="vl-paper-links"><a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Huang_RefSR-NeRF_Towards_High_Fidelity_and_Super_Resolution_View_Synthesis_CVPR_2023_paper.pdf">Paper<span aria-hidden="true"> ↗</span></a></div>
+<details class="vl-bib"><summary>BibTeX</summary><pre><code>@inproceedings&#123;huang2023refsr,
+  title=&#123;RefSR-NeRF: Towards High Fidelity and Super Resolution View Synthesis&#125;,
+  author=&#123;Huang, Xudong and Li, Wei and Hu, Jie and Chen, Hanting and Wang, Yunhe&#125;,
+  booktitle=&#123;Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)&#125;,
   year=&#123;2023&#125;
 &#125;</code></pre></details>
 </div>
@@ -230,7 +265,7 @@ redirect_from:
 <article id="paper-realsr" class="vl-paper vl-paper-compact">
 <div class="vl-paper-image"><img src="/images/realsr-r1.png" alt="RealSR-R1 vision-language reasoning and reward framework (from the authors’ official repository)" loading="lazy" decoding="async"></div>
 <div class="vl-paper-content">
-<div class="vl-paper-meta"><span class="vl-venue">arXiv 2025 · preprint</span><span class="vl-category">Visual generation &amp; alignment</span></div>
+<div class="vl-paper-meta"><span class="vl-venue">arXiv 2025 · preprint</span><span class="vl-category">Visual generation &amp; post-training</span></div>
 <h3>RealSR-R1: Reinforcement Learning for Real-World Image Super-Resolution with Vision-Language Chain-of-Thought</h3>
 <p class="vl-authors">Junbo Qiao, Miaomiao Cai, <strong>Wei Li</strong>, Xudong Huang, Jie Hu, Xinghao Chen, Shaohui Lin, Hongkai Xiong</p>
 
@@ -247,7 +282,7 @@ redirect_from:
 <article id="paper-allosr" class="vl-paper vl-paper-compact">
 <div class="vl-paper-image"><img src="/images/AlloSR.png" alt="AlloSR² teaser for one-step super-resolution" loading="lazy" decoding="async"></div>
 <div class="vl-paper-content">
-<div class="vl-paper-meta"><span class="vl-venue">ECCV 2026</span><span class="vl-category">Visual generation &amp; alignment</span></div>
+<div class="vl-paper-meta"><span class="vl-venue">ECCV 2026</span><span class="vl-category">Visual generation &amp; post-training</span></div>
 <h3>AlloSR<sup>2</sup>: Rectifying One-Step Super-Resolution to Stay Real via Allomorphic Generative Flows</h3>
 <p class="vl-authors">Zihan Wang<sup>*</sup>, Xudong Huang<sup>*</sup>, Junbo Qiao, <strong>Wei Li</strong><sup>&dagger;</sup>, Jie Hu, Xinghao Chen, Shaohui Lin<sup>&dagger;</sup></p>
 <p class="vl-role">Equal contribution (*) · Corresponding authors (†)</p>
@@ -320,10 +355,26 @@ redirect_from:
 &#125;</code></pre></details>
 </div>
 </article>
+<article id="paper-sam4ir" class="vl-paper vl-paper-compact">
+<div class="vl-paper-image"><img src="/images/sam4ir.png" alt="SAM4IR semantic priors fusion and distillation framework (Figure 2, authors’ preprint)" loading="lazy" decoding="async"></div>
+<div class="vl-paper-content">
+<div class="vl-paper-meta"><span class="vl-venue">CVPR 2024</span><span class="vl-category">On-device intelligence</span></div>
+<h3>Distilling Semantic Priors from SAM to Efficient Image Restoration Models</h3>
+<p class="vl-authors">Quan Zhang, Xiaoyu Liu, <strong>Wei Li</strong>, Hanting Chen, Junchao Liu, Jie Hu, Zhiwei Xiong, Chun Yuan, Yunhe Wang</p>
+<p class="vl-description">Distilling SAM’s semantic priors into efficient restoration models without adding inference overhead.</p>
+<div class="vl-paper-links"><a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Zhang_Distilling_Semantic_Priors_from_SAM_to_Efficient_Image_Restoration_Models_CVPR_2024_paper.pdf">Paper<span aria-hidden="true"> ↗</span></a><a href="https://arxiv.org/abs/2403.16368">Preprint<span aria-hidden="true"> ↗</span></a></div>
+<details class="vl-bib"><summary>BibTeX</summary><pre><code>@inproceedings&#123;zhang2024distilling,
+  title=&#123;Distilling Semantic Priors from SAM to Efficient Image Restoration Models&#125;,
+  author=&#123;Zhang, Quan and Liu, Xiaoyu and Li, Wei and Chen, Hanting and Liu, Junchao and Hu, Jie and Xiong, Zhiwei and Yuan, Chun and Wang, Yunhe&#125;,
+  booktitle=&#123;Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition&#125;,
+  year=&#123;2024&#125;
+&#125;</code></pre></details>
+</div>
+</article>
 <article id="paper-rddm" class="vl-paper vl-paper-compact">
 <div class="vl-paper-image"><img src="/images/rddm.png" alt="RDDM Teaser" loading="lazy" decoding="async"></div>
 <div class="vl-paper-content">
-<div class="vl-paper-meta"><span class="vl-venue">arXiv 2025</span><span class="vl-category">Visual generation &amp; alignment</span></div>
+<div class="vl-paper-meta"><span class="vl-venue">arXiv 2025</span><span class="vl-category">Visual generation &amp; post-training</span></div>
 <h3>RDDM: Practicing Raw Domain Diffusion Model for Real-World Image Restoration</h3>
 <p class="vl-authors">Yan Chen, Yi Wen, <strong>Wei Li</strong>, Junchao Liu, Yong Guo, Jie Hu, Xinghao Chen</p>
 <p class="vl-role">Project leader</p>
@@ -334,23 +385,6 @@ redirect_from:
   author=&#123;Chen, Yan and Wen, Yi and Li, Wei and Liu, Junchao and Guo, Yong and Hu, Jie and Chen, Xinghao&#125;,
   journal=&#123;arXiv preprint&#125;,
   year=&#123;2025&#125;
-&#125;</code></pre></details>
-</div>
-</article>
-<article id="paper-refsr" class="vl-paper vl-paper-compact">
-<div class="vl-paper-image"><img src="/images/refsr-nerf.png" alt="RefSR-NeRF Teaser" loading="lazy" decoding="async"></div>
-<div class="vl-paper-content">
-<div class="vl-paper-meta"><span class="vl-venue">CVPR 2023</span><span class="vl-category">Visual generation &amp; alignment</span></div>
-<h3>RefSR-NeRF: Towards High Fidelity and Super Resolution View Synthesis</h3>
-<p class="vl-authors">Xudong Huang, <strong>Wei Li</strong>, Jie Hu, Hanting Chen, Yunhe Wang</p>
-<p class="vl-role">Project leader · Co-first author</p>
-<p class="vl-description">Reference-guided high-fidelity novel-view synthesis and super-resolution.</p>
-<div class="vl-paper-links"><a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Huang_RefSR-NeRF_Towards_High_Fidelity_and_Super_Resolution_View_Synthesis_CVPR_2023_paper.pdf">Paper<span aria-hidden="true"> ↗</span></a></div>
-<details class="vl-bib"><summary>BibTeX</summary><pre><code>@inproceedings&#123;huang2023refsr,
-  title=&#123;RefSR-NeRF: Towards High Fidelity and Super Resolution View Synthesis&#125;,
-  author=&#123;Huang, Xudong and Li, Wei and Hu, Jie and Chen, Hanting and Wang, Yunhe&#125;,
-  booktitle=&#123;Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)&#125;,
-  year=&#123;2023&#125;
 &#125;</code></pre></details>
 </div>
 </article>
