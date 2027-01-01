@@ -189,9 +189,9 @@ body:has(.vl-home) .masthead__menu a{font-family:"Source Sans 3",Arial,sans-seri
 .vl-visitor-metric span{font:550 16px/1.5 "Source Sans 3",Arial,sans-serif;color:var(--muted)}
 .vl-home .vl-visitor-summary .vl-visitor-meta{font:400 14px/1.55 "Source Sans 3",Arial,sans-serif;margin:0 0 9px;color:var(--muted)}
 .vl-visitor-summary a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--rule)}
-.vl-home .vl-visitor-widget{margin:0;min-width:0;text-align:center}
-.vl-visitor-widget .vl-map-link{display:block;line-height:0}
-.vl-world-map{display:block;width:100%;height:auto;overflow:visible}
+.vl-home .vl-visitor-widget{display:block; width:100%; margin:0;min-width:0;text-align:center}
+.vl-visitor-widget .vl-map-link{display:block;width:100%;line-height:0}
+.vl-home .vl-world-map{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:2/1;overflow:visible}
 .vl-vis-map-marker{fill:#242424;fill-opacity:.88;stroke:white;stroke-width:1.8}
 .vl-home .vl-visitor-widget figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:5px 12px;text-align:left;align-items:center;font:400 13px/1.45 "Source Sans 3",Arial,sans-serif;color:var(--muted);padding-top:8px}
 .vl-home .vl-visitor-widget figcaption a{color:inherit;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
