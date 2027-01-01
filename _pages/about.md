@@ -108,41 +108,37 @@ redirect_from:
 &#125;</code></pre></details>
 </div>
 </article>
-<article id="paper-realsr" class="vl-paper vl-feature">
-<div class="vl-paper-image"><img src="/images/realsr-r1.png" alt="RealSR-R1 vision-language reasoning and reward framework (from the authors’ official repository)" loading="lazy" decoding="async"></div>
+<article id="paper-cbq" class="vl-paper vl-feature">
+<div class="vl-paper-image"><img src="/images/cbq.png" alt="CBQ Teaser" loading="lazy" decoding="async"></div>
 <div class="vl-paper-content">
-<div class="vl-paper-meta"><span class="vl-venue">arXiv 2025 · preprint</span><span class="vl-category">Visual generation &amp; alignment</span></div>
-<h3>RealSR-R1: Reinforcement Learning for Real-World Image Super-Resolution with Vision-Language Chain-of-Thought</h3>
-<p class="vl-authors">Junbo Qiao, Miaomiao Cai, <strong>Wei Li</strong>, Xudong Huang, Jie Hu, Xinghao Chen, Shaohui Lin, Hongkai Xiong</p>
+<div class="vl-paper-meta"><span class="vl-venue">ICLR 2025 · <span class="vl-spotlight">Spotlight</span></span><span class="vl-category">Efficient foundation models</span></div>
+<h3>CBQ: Cross-Block Quantization for Large Language Models</h3>
+<p class="vl-authors">Xin Ding, Xiaoyu Liu, Zhijun Tu, Yun Zhang, <strong>Wei Li</strong>, Jie Hu, Hanting Chen, Yehui Tang, Zhiwei Xiong, Baoqun Yin, Yunhe Wang</p>
 
-<p class="vl-description">Vision-language reasoning and GRPO with multiple rewards for real-world restoration.</p>
-<div class="vl-paper-links"><a href="https://arxiv.org/abs/2506.16796v4">Preprint<span aria-hidden="true"> ↗</span></a><a href="https://github.com/Junboooo/RealSR-R1">Code<span aria-hidden="true"> ↗</span></a></div>
-<details class="vl-bib"><summary>BibTeX</summary><pre><code>@article&#123;qiao2025realsr,
-  title=&#123;RealSR-R1: Reinforcement Learning for Real-World Image Super-Resolution with Vision-Language Chain-of-Thought&#125;,
-  author=&#123;Qiao, Junbo and Cai, Miaomiao and Li, Wei and Huang, Xudong and Hu, Jie and Chen, Xinghao and Lin, Shaohui and Xiong, Hongkai&#125;,
-  journal=&#123;arXiv preprint arXiv:2506.16796&#125;,
+<p class="vl-description">Cross-block quantization to improve low-bit LLM compression.</p>
+<div class="vl-paper-links"><a href="https://proceedings.iclr.cc/paper_files/paper/2025/file/15212bd2265c4a3ab0dbc1b1982c1b69-Paper-Conference.pdf">Paper<span aria-hidden="true"> ↗</span></a></div>
+<details class="vl-bib"><summary>BibTeX</summary><pre><code>@inproceedings&#123;ding2025cbq,
+  title=&#123;CBQ: Cross-Block Quantization for Large Language Models&#125;,
+  author=&#123;Ding, Xin and Liu, Xiaoyu and Tu, Zhijun and Zhang, Yun and Li, Wei and Hu, Jie and Chen, Hanting and Tang, Yehui and Xiong, Zhiwei and Yin, Baoqun and Wang, Yunhe&#125;,
+  booktitle=&#123;The Thirteenth International Conference on Learning Representations&#125;,
   year=&#123;2025&#125;
 &#125;</code></pre></details>
 </div>
 </article>
-<article id="paper-allosr" class="vl-paper vl-feature">
-<div class="vl-paper-image"><img src="/images/AlloSR.png" alt="AlloSR² teaser for one-step super-resolution" loading="lazy" decoding="async"></div>
+<article id="paper-mipkd" class="vl-paper vl-feature">
+<div class="vl-paper-image"><img src="/images/mipkd.png" alt="MiPKD Teaser for Image Super-Resolution" loading="lazy" decoding="async"></div>
 <div class="vl-paper-content">
-<div class="vl-paper-meta"><span class="vl-venue">ECCV 2026</span><span class="vl-category">Visual generation &amp; alignment</span></div>
-<h3>AlloSR<sup>2</sup>: Rectifying One-Step Super-Resolution to Stay Real via Allomorphic Generative Flows</h3>
-<p class="vl-authors">Zihan Wang<sup>*</sup>, Xudong Huang<sup>*</sup>, Junbo Qiao, <strong>Wei Li</strong><sup>&dagger;</sup>, Jie Hu, Xinghao Chen, Shaohui Lin<sup>&dagger;</sup></p>
-<p class="vl-role">Equal contribution (*) · Corresponding authors (†)</p>
-<p class="vl-description">One-step generative restoration that balances reconstruction fidelity and realism.</p>
-<div class="vl-paper-links"><a href="https://doi.org/10.1007/978-3-032-37271-0_32">Paper<span aria-hidden="true"> ↗</span></a><a href="https://arxiv.org/abs/2604.19238">Preprint<span aria-hidden="true"> ↗</span></a></div>
-<details class="vl-bib"><summary>BibTeX</summary><pre><code>@inproceedings&#123;wang2026allosr,
-  title = &#123;&#123;AlloSR&#125;$^2$: Rectifying One-Step Super-Resolution to Stay Real via Allomorphic Generative Flows&#125;,
-  author = &#123;Wang, Zihan and Huang, Xudong and Qiao, Junbo and Li, Wei and Hu, Jie and Chen, Xinghao and Lin, Shaohui&#125;,
-  booktitle = &#123;European Conference on Computer Vision (ECCV)&#125;,
-  year = &#123;2026&#125;,
-  volume = &#123;17013&#125;,
-  pages = &#123;585--602&#125;,
-  doi = &#123;10.1007/978-3-032-37271-0_32&#125;,
-  url = &#123;https://doi.org/10.1007/978-3-032-37271-0_32&#125;
+<div class="vl-paper-meta"><span class="vl-venue">ICLR 2025 · <span class="vl-spotlight">Spotlight</span></span><span class="vl-category">On-device intelligence</span></div>
+<h3>Knowledge distillation with multi-granularity mixture of priors for image super-resolution</h3>
+<p class="vl-authors">Simiao Li, Yun Zhang, <strong>Wei Li</strong>, Hanting Chen, Wenjia Wang, Bingyi Jing, Shaohui Lin, Jie Hu</p>
+<p class="vl-role">Project leader · Co-first author</p>
+<p class="vl-description">Multi-granularity priors for feature- and block-level distillation in super-resolution.</p>
+<div class="vl-paper-links"><a href="https://proceedings.iclr.cc/paper_files/paper/2025/file/dcdaccb57420cb344b73da90f2281f11-Paper-Conference.pdf">Paper<span aria-hidden="true"> ↗</span></a></div>
+<details class="vl-bib"><summary>BibTeX</summary><pre><code>@inproceedings&#123;li2025knowledge,
+  title=&#123;Knowledge distillation with multi-granularity mixture of priors for image super-resolution&#125;,
+  author=&#123;Li, Simiao and Zhang, Yun and Li, Wei and Chen, Hanting and Wang, Wenjia and Jing, Bingyi and Lin, Shaohui and Hu, Jie&#125;,
+  booktitle=&#123;The Thirteenth International Conference on Learning Representations&#125;,
+  year=&#123;2025&#125;
 &#125;</code></pre></details>
 </div>
 </article>
@@ -204,7 +200,8 @@ redirect_from:
 </article>
 </div>
 <div class="vl-subhead"><h3>Further Selected Work</h3></div>
-<div class="vl-more-papers"><article id="paper-dackl" class="vl-paper vl-paper-compact">
+<div class="vl-more-papers">
+<article id="paper-dackl" class="vl-paper vl-paper-compact">
 <div class="vl-paper-image"><img src="/images/dac-kl.png" alt="Multi-granularity semantic revision method overview" loading="lazy" decoding="async"></div>
 <div class="vl-paper-content">
 <div class="vl-paper-meta"><span class="vl-venue">ACL 2026</span><span class="vl-category">Efficient foundation models</span></div>
@@ -224,37 +221,41 @@ redirect_from:
 &#125;</code></pre></details>
 </div>
 </article>
-<article id="paper-cbq" class="vl-paper vl-paper-compact">
-<div class="vl-paper-image"><img src="/images/cbq.png" alt="CBQ Teaser" loading="lazy" decoding="async"></div>
+<article id="paper-realsr" class="vl-paper vl-paper-compact">
+<div class="vl-paper-image"><img src="/images/realsr-r1.png" alt="RealSR-R1 vision-language reasoning and reward framework (from the authors’ official repository)" loading="lazy" decoding="async"></div>
 <div class="vl-paper-content">
-<div class="vl-paper-meta"><span class="vl-venue">ICLR 2025 · <span class="vl-spotlight">Spotlight</span></span><span class="vl-category">Efficient foundation models</span></div>
-<h3>CBQ: Cross-Block Quantization for Large Language Models</h3>
-<p class="vl-authors">Xin Ding, Xiaoyu Liu, Zhijun Tu, Yun Zhang, <strong>Wei Li</strong>, Jie Hu, Hanting Chen, Yehui Tang, Zhiwei Xiong, Baoqun Yin, Yunhe Wang</p>
+<div class="vl-paper-meta"><span class="vl-venue">arXiv 2025 · preprint</span><span class="vl-category">Visual generation &amp; alignment</span></div>
+<h3>RealSR-R1: Reinforcement Learning for Real-World Image Super-Resolution with Vision-Language Chain-of-Thought</h3>
+<p class="vl-authors">Junbo Qiao, Miaomiao Cai, <strong>Wei Li</strong>, Xudong Huang, Jie Hu, Xinghao Chen, Shaohui Lin, Hongkai Xiong</p>
 
-<p class="vl-description">Cross-block quantization to improve low-bit LLM compression.</p>
-<div class="vl-paper-links"><a href="https://proceedings.iclr.cc/paper_files/paper/2025/file/15212bd2265c4a3ab0dbc1b1982c1b69-Paper-Conference.pdf">Paper<span aria-hidden="true"> ↗</span></a></div>
-<details class="vl-bib"><summary>BibTeX</summary><pre><code>@inproceedings&#123;ding2025cbq,
-  title=&#123;CBQ: Cross-Block Quantization for Large Language Models&#125;,
-  author=&#123;Ding, Xin and Liu, Xiaoyu and Tu, Zhijun and Zhang, Yun and Li, Wei and Hu, Jie and Chen, Hanting and Tang, Yehui and Xiong, Zhiwei and Yin, Baoqun and Wang, Yunhe&#125;,
-  booktitle=&#123;The Thirteenth International Conference on Learning Representations&#125;,
+<p class="vl-description">Vision-language reasoning and GRPO with multiple rewards for real-world restoration.</p>
+<div class="vl-paper-links"><a href="https://arxiv.org/abs/2506.16796v4">Preprint<span aria-hidden="true"> ↗</span></a><a href="https://github.com/Junboooo/RealSR-R1">Code<span aria-hidden="true"> ↗</span></a></div>
+<details class="vl-bib"><summary>BibTeX</summary><pre><code>@article&#123;qiao2025realsr,
+  title=&#123;RealSR-R1: Reinforcement Learning for Real-World Image Super-Resolution with Vision-Language Chain-of-Thought&#125;,
+  author=&#123;Qiao, Junbo and Cai, Miaomiao and Li, Wei and Huang, Xudong and Hu, Jie and Chen, Xinghao and Lin, Shaohui and Xiong, Hongkai&#125;,
+  journal=&#123;arXiv preprint arXiv:2506.16796&#125;,
   year=&#123;2025&#125;
 &#125;</code></pre></details>
 </div>
 </article>
-<article id="paper-mipkd" class="vl-paper vl-paper-compact">
-<div class="vl-paper-image"><img src="/images/mipkd.png" alt="MiPKD Teaser for Image Super-Resolution" loading="lazy" decoding="async"></div>
+<article id="paper-allosr" class="vl-paper vl-paper-compact">
+<div class="vl-paper-image"><img src="/images/AlloSR.png" alt="AlloSR² teaser for one-step super-resolution" loading="lazy" decoding="async"></div>
 <div class="vl-paper-content">
-<div class="vl-paper-meta"><span class="vl-venue">ICLR 2025 · <span class="vl-spotlight">Spotlight</span></span><span class="vl-category">On-device intelligence</span></div>
-<h3>Knowledge distillation with multi-granularity mixture of priors for image super-resolution</h3>
-<p class="vl-authors">Simiao Li, Yun Zhang, <strong>Wei Li</strong>, Hanting Chen, Wenjia Wang, Bingyi Jing, Shaohui Lin, Jie Hu</p>
-<p class="vl-role">Project leader · Co-first author</p>
-<p class="vl-description">Multi-granularity priors for feature- and block-level distillation in super-resolution.</p>
-<div class="vl-paper-links"><a href="https://proceedings.iclr.cc/paper_files/paper/2025/file/dcdaccb57420cb344b73da90f2281f11-Paper-Conference.pdf">Paper<span aria-hidden="true"> ↗</span></a></div>
-<details class="vl-bib"><summary>BibTeX</summary><pre><code>@inproceedings&#123;li2025knowledge,
-  title=&#123;Knowledge distillation with multi-granularity mixture of priors for image super-resolution&#125;,
-  author=&#123;Li, Simiao and Zhang, Yun and Li, Wei and Chen, Hanting and Wang, Wenjia and Jing, Bingyi and Lin, Shaohui and Hu, Jie&#125;,
-  booktitle=&#123;The Thirteenth International Conference on Learning Representations&#125;,
-  year=&#123;2025&#125;
+<div class="vl-paper-meta"><span class="vl-venue">ECCV 2026</span><span class="vl-category">Visual generation &amp; alignment</span></div>
+<h3>AlloSR<sup>2</sup>: Rectifying One-Step Super-Resolution to Stay Real via Allomorphic Generative Flows</h3>
+<p class="vl-authors">Zihan Wang<sup>*</sup>, Xudong Huang<sup>*</sup>, Junbo Qiao, <strong>Wei Li</strong><sup>&dagger;</sup>, Jie Hu, Xinghao Chen, Shaohui Lin<sup>&dagger;</sup></p>
+<p class="vl-role">Equal contribution (*) · Corresponding authors (†)</p>
+<p class="vl-description">One-step generative restoration that balances reconstruction fidelity and realism.</p>
+<div class="vl-paper-links"><a href="https://doi.org/10.1007/978-3-032-37271-0_32">Paper<span aria-hidden="true"> ↗</span></a><a href="https://arxiv.org/abs/2604.19238">Preprint<span aria-hidden="true"> ↗</span></a></div>
+<details class="vl-bib"><summary>BibTeX</summary><pre><code>@inproceedings&#123;wang2026allosr,
+  title = &#123;&#123;AlloSR&#125;$^2$: Rectifying One-Step Super-Resolution to Stay Real via Allomorphic Generative Flows&#125;,
+  author = &#123;Wang, Zihan and Huang, Xudong and Qiao, Junbo and Li, Wei and Hu, Jie and Chen, Xinghao and Lin, Shaohui&#125;,
+  booktitle = &#123;European Conference on Computer Vision (ECCV)&#125;,
+  year = &#123;2026&#125;,
+  volume = &#123;17013&#125;,
+  pages = &#123;585--602&#125;,
+  doi = &#123;10.1007/978-3-032-37271-0_32&#125;,
+  url = &#123;https://doi.org/10.1007/978-3-032-37271-0_32&#125;
 &#125;</code></pre></details>
 </div>
 </article>
@@ -346,7 +347,8 @@ redirect_from:
   year=&#123;2023&#125;
 &#125;</code></pre></details>
 </div>
-</article></div>
+</article>
+</div>
 </section>
 
 <section id="profile" class="vl-section">
