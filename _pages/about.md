@@ -162,8 +162,8 @@ redirect_from:
 &#125;</code></pre></details>
 </div>
 </article>
-<article id="paper-radar" class="vl-paper vl-feature vl-no-media">
-
+<article id="paper-radar" class="vl-paper vl-feature">
+<div class="vl-paper-image"><img src="/images/radar.jpg" alt="RadAR radial-parallel autoregressive generation and nested attention, Figure 3 from the authors’ arXiv preprint (CC BY 4.0)" loading="lazy" decoding="async"></div>
 <div class="vl-paper-content">
 <div class="vl-paper-meta"><span class="vl-venue">ACM Multimedia 2026</span><span class="vl-category">Efficient foundation models</span></div>
 <h3>RadAR: Accelerating Autoregressive Visual Generation with Radial Decoding</h3>
@@ -180,8 +180,8 @@ redirect_from:
 &#125;</code></pre></details>
 </div>
 </article>
-<article id="paper-genimage" class="vl-paper vl-feature vl-no-media">
-
+<article id="paper-genimage" class="vl-paper vl-feature">
+<div class="vl-paper-image"><img src="/images/genimage.jpg" alt="GenImage dataset examples comparing real ImageNet images with images from eight generators (official project visualization)" loading="lazy" decoding="async"></div>
 <div class="vl-paper-content">
 <div class="vl-paper-meta"><span class="vl-venue">NeurIPS 2023 · Datasets and Benchmarks</span><span class="vl-category">Visual generation &amp; alignment</span></div>
 <h3>GenImage: A Million-Scale Benchmark for Detecting AI-Generated Image</h3>
