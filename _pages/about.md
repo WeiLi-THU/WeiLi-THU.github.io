@@ -11,7 +11,7 @@ redirect_from:
   - /about.html
 ---
 
-<link rel="stylesheet" href="/assets/css/wei-home.css?v=20270101-visitors">
+<link rel="stylesheet" href="/assets/css/wei-home.css?v=20270101-readership">
 
 <div class="vl-home" id="about">
 
@@ -357,7 +357,14 @@ redirect_from:
 <section id="join" class="vl-section vl-join"><div><h2>Let's build useful AI.</h2><p>We are seeking talented, self-motivated research interns interested in multimodal generation, reinforcement learning and efficient generative AI. Join us to explore challenging problems, build practical technology and publish impactful research.</p></div><a class="vl-primary" href="mailto:l-w16@tsinghua.org.cn">Contact me by email ↗</a></section>
 
 <section id="visitors" class="vl-section vl-visitors" aria-labelledby="vl-visitors-title">
-<div class="vl-visitor-summary"><h2 id="vl-visitors-title">Visitor Statistics</h2><p>Pageviews and geographic distribution of daily-deduplicated visitors.</p><p class="vl-visitor-meta">Tracking since January 2027. Counts are approximate and based on IP-derived country or region, not individual identity.<br><a href="https://s05.flagcounter.com/more/KAoL/" rel="noopener noreferrer">View traffic history &amp; visitor statistics ↗</a> · <a href="https://s05.flagcounter.com/privacy.html" rel="noopener noreferrer">Analytics privacy</a></p></div>
-<div class="vl-visitor-widget"><a href="https://s05.flagcounter.com/countries/KAoL/" rel="noopener noreferrer"><img src="https://s05.flagcounter.com/count2/KAoL/bg_FFFFFF/txt_000000/border_FFFFFF/columns_3/maxflags_12/viewers_0/labels_1/pageviews_1/flags_1/percent_0/" alt="Visitor counts by country or region, total pageviews, and number of countries or regions" decoding="async" referrerpolicy="no-referrer"></a></div>
+<div class="vl-visitor-summary">
+<h2 id="vl-visitors-title">Global Readership</h2>
+<div class="vl-visitor-metric"><strong id="vl-visitor-total">572</strong><span>Estimated cumulative visitors</span></div>
+<p class="vl-visitor-meta">Includes 572 previously recorded visitors and subsequent daily-deduplicated counts. <span id="vl-visitor-updated">Updated 1 Jan 2027 (UTC)</span>.</p>
+<p class="vl-visitor-meta">The map reflects IP-derived countries and regions recorded since January 2027; earlier locations are unavailable. Counts are approximate, not verified individual identities.</p>
+<p class="vl-visitor-meta"><a href="https://s05.flagcounter.com/countries/KAoL/" rel="noopener noreferrer">Country breakdown ↗</a> · <a href="https://s05.flagcounter.com/more30/KAoL/" rel="noopener noreferrer">Traffic history ↗</a> · <a href="https://s05.flagcounter.com/privacy.html" rel="noopener noreferrer">Analytics privacy</a></p>
+</div>
+<figure class="vl-visitor-widget"><a href="https://s05.flagcounter.com/gmap/KAoL/" rel="noopener noreferrer"><img src="https://s05.flagcounter.com/map/KAoL/size_l/txt_000000/border_FFFFFF/pageviews_1/viewers_3/flags_1/" alt="World map of visitor countries and regions, pageviews and geographic reach since January 2027" width="800" height="375" decoding="async" referrerpolicy="no-referrer"></a><figcaption>Visitor locations · click for interactive map</figcaption></figure>
 </section>
+<script src="/assets/js/visitor-stats.js?v=20270101" defer></script>
 </div>
