@@ -11,7 +11,7 @@ redirect_from:
   - /about.html
 ---
 
-<link rel="stylesheet" href="/assets/css/wei-home.css?v=20270102-port-expo">
+<link rel="stylesheet" href="/assets/css/wei-home.css?v=20270102-publications-first">
 
 <div class="vl-home" id="about">
 
@@ -55,40 +55,6 @@ redirect_from:
 <article><h3>Efficient Foundation Models</h3><p>Cross-tokenizer and semantic knowledge distillation, low-bit quantization and efficient inference for foundation models.</p><div class="vl-topic-links"><a href="#paper-escot">E-SCOT</a><a href="#paper-cbq">CBQ</a><a href="#paper-dackl">DAC-KL</a></div></article>
 <article><h3>On-device Intelligence</h3><p>Latency-aware architectures, multi-granularity knowledge distillation and semantic knowledge transfer for resource-constrained visual intelligence.</p><div class="vl-topic-links"><a href="#paper-lipt">LIPT</a><a href="#paper-mipkd">MiPKD</a><a href="#paper-sam4ir">SAM4IR</a></div></article>
 </div>
-</section>
-
-<section id="impact" class="vl-section">
-<div class="vl-section-title"><div><h2>Industry Impact</h2></div></div>
-<p class="vl-impact-intro">I lead research and development that translates advances in generative AI and efficient foundation models into practical technologies for resource-constrained devices. Our innovations in intelligent imaging and on-device visual intelligence have been deployed across <strong>tens of millions of Huawei devices worldwide</strong>.</p>
-<div class="vl-industry-areas">
-<div><h3>Intelligent Imaging</h3><p>Real-world image restoration, telephoto enhancement, portrait imaging and efficient visual generation.</p></div>
-<div><h3>On-device Generative AI</h3><p>Efficient model architectures and low-latency visual intelligence for interactive creative applications.</p></div>
-</div>
-<div class="vl-industry-heading"><h3>Selected Commercial Products</h3><span>Official product imagery</span></div>
-<div class="vl-product-grid">
-<figure class="vl-product"><a class="vl-product-media" href="https://consumer.huawei.com/cn/phones/pura90-pro-max/" aria-label="Official HUAWEI Pura 90 Series product page"><img src="/images/industry/pura90.jpg" alt="HUAWEI Pura 90 Series, official Huawei product image" loading="lazy" decoding="async"></a><figcaption><a href="https://consumer.huawei.com/cn/phones/pura90-pro-max/">HUAWEI Pura 90 Series <span aria-hidden="true">↗</span></a></figcaption></figure>
-<figure class="vl-product"><a class="vl-product-media" href="https://consumer.huawei.com/cn/phones/pura-x-view/" aria-label="Official HUAWEI Pura X View product page"><img src="/images/industry/pura-x-view.png" alt="HUAWEI Pura X View, official Huawei product image" loading="lazy" decoding="async"></a><figcaption><a href="https://consumer.huawei.com/cn/phones/pura-x-view/">HUAWEI Pura X View <span aria-hidden="true">↗</span></a></figcaption></figure>
-<figure class="vl-product"><a class="vl-product-media" href="https://consumer.huawei.com/cn/phones/mate80-pro-max/" aria-label="Official HUAWEI Mate 80 Series product page"><img src="/images/industry/mate80.jpg" alt="HUAWEI Mate 80 Series, official Huawei product image" loading="lazy" decoding="async"></a><figcaption><a href="https://consumer.huawei.com/cn/phones/mate80-pro-max/">HUAWEI Mate 80 Series <span aria-hidden="true">↗</span></a></figcaption></figure>
-<figure class="vl-product"><a class="vl-product-media" href="https://consumer.huawei.com/cn/phones/pura80-ultra/" aria-label="Official HUAWEI Pura 80 Series product page"><img src="/images/industry/pura80.jpg" alt="HUAWEI Pura 80 Series, official Huawei product image" loading="lazy" decoding="async"></a><figcaption><a href="https://consumer.huawei.com/cn/phones/pura80-ultra/">HUAWEI Pura 80 Series <span aria-hidden="true">↗</span></a></figcaption></figure>
-<figure class="vl-product"><a class="vl-product-media" href="https://consumer.huawei.com/cn/phones/pura-x/" aria-label="Official HUAWEI Pura X Series product page"><img src="/images/industry/pura-x.jpg" alt="HUAWEI Pura X Series, official Huawei product image" loading="lazy" decoding="async"></a><figcaption><a href="https://consumer.huawei.com/cn/phones/pura-x/">HUAWEI Pura X Series <span aria-hidden="true">↗</span></a></figcaption></figure>
-<figure class="vl-product"><a class="vl-product-media" href="https://consumer.huawei.com/cn/support/phones/mate70/" aria-label="Official HUAWEI Mate 70 Series product page"><img src="/images/industry/mate70.jpg" alt="HUAWEI Mate 70 Series, official Huawei product image" loading="lazy" decoding="async"></a><figcaption><a href="https://consumer.huawei.com/cn/support/phones/mate70/">HUAWEI Mate 70 Series <span aria-hidden="true">↗</span></a></figcaption></figure>
-<figure class="vl-product"><a class="vl-product-media" href="https://consumer.huawei.com/hk/press/news/2020/mate40pro_locallaunch/" aria-label="Official HUAWEI Mate 40 Pro launch announcement"><img src="/images/industry/mate40.png" alt="HUAWEI Mate 40 Pro, official Huawei launch product image" loading="lazy" decoding="async"></a><figcaption><a href="https://consumer.huawei.com/hk/press/news/2020/mate40series_globallaunch/">HUAWEI Mate 40 Series <span aria-hidden="true">↗</span></a><span class="vl-product-note">Kirin 9000 platform</span></figcaption></figure>
-<figure class="vl-product"><a class="vl-product-media" href="https://consumer.huawei.com/uk/tablets/matepad-pro-12-2-2024/" aria-label="Official HUAWEI MatePad Pro product page"><img src="/images/industry/gopaint.jpg" alt="Huawei promotional image of an artist using GoPaint on a MatePad Pro" loading="lazy" decoding="async"></a><figcaption><a href="https://consumer.huawei.com/cn/mobileservices/gopaint/">HUAWEI MatePad Pro · GoPaint <span aria-hidden="true">↗</span></a></figcaption></figure>
-</div>
-<p class="vl-source">Product images courtesy of Huawei. Links lead to official public product, launch and application pages.</p>
-<article class="vl-enterprise-case" aria-labelledby="vl-smart-port-title" id="smart-port">
-<div class="vl-enterprise-kicker">ENTERPRISE AI · COMMERCIAL DEPLOYMENT</div>
-<h3 id="vl-smart-port-title">Smart Customs &amp; Land Ports</h3>
-<div class="vl-enterprise-layout"><div class="vl-enterprise-copy">
-<p>I led the optimization and iterative delivery of two computer vision capabilities for Huawei's 5G-enabled smart customs inspection solution: fine-grained trademark detection and matching, and hazardous-goods label recognition. Through customer-driven refinement, our team improved recognition accuracy and efficiency under real-world operating conditions.</p>
-<p>The technologies were deployed at multiple customs ports in China and overseas, supporting more efficient cargo inspection and demonstrating the practical value of AI in international trade and logistics.</p>
-<div class="vl-enterprise-links"><a href="https://e.huawei.com/en/industries/customs-and-port">Huawei Smart Land Port Solution ↗</a><a href="https://e.huawei.com/cn/news/ebg/2022/huawei-smart-harbour-smart-port">Official solution launch ↗</a></div>
-</div>
-<aside class="vl-enterprise-gallery" aria-label="Public smart customs application imagery">
-<figure><a href="https://m.kunming.cn/news/c/2023-08-20/13747072.shtml"><img src="/images/industry/smart-port-expo.jpg" alt="Huawei smart land port technology exhibition at the 2023 China–South Asia Expo" width="750" height="500" loading="lazy" decoding="async"></a><figcaption><a href="https://m.kunming.cn/news/c/2023-08-20/13747072.shtml">China–South Asia Expo 2023 ↗</a> · Smart port showcase</figcaption></figure>
-</aside>
-</div>
-</article>
 </section>
 
 <section id="selected-publications" class="vl-section">
@@ -240,7 +206,8 @@ redirect_from:
 </div>
 </article>
 </div>
-<div class="vl-subhead"><h3>Further Selected Work</h3></div>
+<details class="vl-further-work" id="further-work">
+<summary><span class="vl-further-title">Further Selected Work</span><span class="vl-further-count">8 papers</span></summary>
 <div class="vl-more-papers">
 <article id="paper-dackl" class="vl-paper vl-paper-compact">
 <div class="vl-paper-image"><img src="/images/dac-kl.png" alt="Multi-granularity semantic revision method overview" loading="lazy" decoding="async"></div>
@@ -389,6 +356,41 @@ redirect_from:
 </div>
 </article>
 </div>
+</details>
+</section>
+
+<section id="impact" class="vl-section">
+<div class="vl-section-title"><div><h2>Industry Impact</h2></div></div>
+<p class="vl-impact-intro">I lead research and development that translates advances in generative AI and efficient foundation models into practical technologies for resource-constrained devices. Our innovations in intelligent imaging and on-device visual intelligence have been deployed across <strong>tens of millions of Huawei devices worldwide</strong>.</p>
+<div class="vl-industry-areas">
+<div><h3>Intelligent Imaging</h3><p>Real-world image restoration, telephoto enhancement, portrait imaging and efficient visual generation.</p></div>
+<div><h3>On-device Generative AI</h3><p>Efficient model architectures and low-latency visual intelligence for interactive creative applications.</p></div>
+</div>
+<div class="vl-industry-heading"><h3>Selected Commercial Products</h3><span>Official product imagery</span></div>
+<div class="vl-product-grid">
+<figure class="vl-product"><a class="vl-product-media" href="https://consumer.huawei.com/cn/phones/pura90-pro-max/" aria-label="Official HUAWEI Pura 90 Series product page"><img src="/images/industry/pura90.jpg" alt="HUAWEI Pura 90 Series, official Huawei product image" loading="lazy" decoding="async"></a><figcaption><a href="https://consumer.huawei.com/cn/phones/pura90-pro-max/">HUAWEI Pura 90 Series <span aria-hidden="true">↗</span></a></figcaption></figure>
+<figure class="vl-product"><a class="vl-product-media" href="https://consumer.huawei.com/cn/phones/pura-x-view/" aria-label="Official HUAWEI Pura X View product page"><img src="/images/industry/pura-x-view.png" alt="HUAWEI Pura X View, official Huawei product image" loading="lazy" decoding="async"></a><figcaption><a href="https://consumer.huawei.com/cn/phones/pura-x-view/">HUAWEI Pura X View <span aria-hidden="true">↗</span></a></figcaption></figure>
+<figure class="vl-product"><a class="vl-product-media" href="https://consumer.huawei.com/cn/phones/mate80-pro-max/" aria-label="Official HUAWEI Mate 80 Series product page"><img src="/images/industry/mate80.jpg" alt="HUAWEI Mate 80 Series, official Huawei product image" loading="lazy" decoding="async"></a><figcaption><a href="https://consumer.huawei.com/cn/phones/mate80-pro-max/">HUAWEI Mate 80 Series <span aria-hidden="true">↗</span></a></figcaption></figure>
+<figure class="vl-product"><a class="vl-product-media" href="https://consumer.huawei.com/cn/phones/pura80-ultra/" aria-label="Official HUAWEI Pura 80 Series product page"><img src="/images/industry/pura80.jpg" alt="HUAWEI Pura 80 Series, official Huawei product image" loading="lazy" decoding="async"></a><figcaption><a href="https://consumer.huawei.com/cn/phones/pura80-ultra/">HUAWEI Pura 80 Series <span aria-hidden="true">↗</span></a></figcaption></figure>
+<figure class="vl-product"><a class="vl-product-media" href="https://consumer.huawei.com/cn/phones/pura-x/" aria-label="Official HUAWEI Pura X Series product page"><img src="/images/industry/pura-x.jpg" alt="HUAWEI Pura X Series, official Huawei product image" loading="lazy" decoding="async"></a><figcaption><a href="https://consumer.huawei.com/cn/phones/pura-x/">HUAWEI Pura X Series <span aria-hidden="true">↗</span></a></figcaption></figure>
+<figure class="vl-product"><a class="vl-product-media" href="https://consumer.huawei.com/cn/support/phones/mate70/" aria-label="Official HUAWEI Mate 70 Series product page"><img src="/images/industry/mate70.jpg" alt="HUAWEI Mate 70 Series, official Huawei product image" loading="lazy" decoding="async"></a><figcaption><a href="https://consumer.huawei.com/cn/support/phones/mate70/">HUAWEI Mate 70 Series <span aria-hidden="true">↗</span></a></figcaption></figure>
+<figure class="vl-product"><a class="vl-product-media" href="https://consumer.huawei.com/hk/press/news/2020/mate40pro_locallaunch/" aria-label="Official HUAWEI Mate 40 Pro launch announcement"><img src="/images/industry/mate40.png" alt="HUAWEI Mate 40 Pro, official Huawei launch product image" loading="lazy" decoding="async"></a><figcaption><a href="https://consumer.huawei.com/hk/press/news/2020/mate40series_globallaunch/">HUAWEI Mate 40 Series <span aria-hidden="true">↗</span></a><span class="vl-product-note">Kirin 9000 platform</span></figcaption></figure>
+<figure class="vl-product"><a class="vl-product-media" href="https://consumer.huawei.com/uk/tablets/matepad-pro-12-2-2024/" aria-label="Official HUAWEI MatePad Pro product page"><img src="/images/industry/gopaint.jpg" alt="Huawei promotional image of an artist using GoPaint on a MatePad Pro" loading="lazy" decoding="async"></a><figcaption><a href="https://consumer.huawei.com/cn/mobileservices/gopaint/">HUAWEI MatePad Pro · GoPaint <span aria-hidden="true">↗</span></a></figcaption></figure>
+</div>
+<p class="vl-source">Product images courtesy of Huawei. Links lead to official public product, launch and application pages.</p>
+<article class="vl-enterprise-case" aria-labelledby="vl-smart-port-title" id="smart-port">
+<div class="vl-enterprise-kicker">ENTERPRISE AI · COMMERCIAL DEPLOYMENT</div>
+<h3 id="vl-smart-port-title">Smart Customs &amp; Land Ports</h3>
+<div class="vl-enterprise-layout"><div class="vl-enterprise-copy">
+<p>I led the optimization and iterative delivery of two computer vision capabilities for Huawei's 5G-enabled smart customs inspection solution: fine-grained trademark detection and matching, and hazardous-goods label recognition. Through customer-driven refinement, our team improved recognition accuracy and efficiency under real-world operating conditions.</p>
+<p>The technologies were deployed at multiple customs ports in China and overseas, supporting more efficient cargo inspection and demonstrating the practical value of AI in international trade and logistics.</p>
+<div class="vl-enterprise-links"><a href="https://e.huawei.com/en/industries/customs-and-port">Huawei Smart Land Port Solution ↗</a><a href="https://e.huawei.com/cn/news/ebg/2022/huawei-smart-harbour-smart-port">Official solution launch ↗</a></div>
+</div>
+<aside class="vl-enterprise-gallery" aria-label="Public smart customs application imagery">
+<figure><a href="https://m.kunming.cn/news/c/2023-08-20/13747072.shtml"><img src="/images/industry/smart-port-expo.jpg" alt="Huawei smart land port technology exhibition at the 2023 China–South Asia Expo" width="750" height="500" loading="lazy" decoding="async"></a><figcaption><a href="https://m.kunming.cn/news/c/2023-08-20/13747072.shtml">China–South Asia Expo 2023 ↗</a> · Smart port showcase</figcaption></figure>
+</aside>
+</div>
+</article>
 </section>
 
 <section id="profile" class="vl-section">
@@ -415,5 +417,6 @@ redirect_from:
 <figcaption><span><span id="vl-map-summary">1 country or region · 5 tracked visits</span><br>Map: <a href="https://www.naturalearthdata.com/">Natural Earth</a> · <a href="https://s05.flagcounter.com/gmap/KAoL/" rel="noopener noreferrer">Interactive map ↗</a></span><a class="vl-pageview-counter" href="https://s05.flagcounter.com/more30/KAoL/" rel="noopener noreferrer"><img src="https://s05.flagcounter.com/mini/KAoL/bg_FFFFFF/txt_000000/border_FFFFFF/flags_0/" alt="Current tracked pageviews" width="160" height="20" decoding="async" referrerpolicy="no-referrer"></a></figcaption>
 </figure>
 </section>
+<script src="/assets/js/publication-navigation.js?v=20270102" defer></script>
 <script src="/assets/js/visitor-stats.js?v=20270101-orange" defer></script>
 </div>
