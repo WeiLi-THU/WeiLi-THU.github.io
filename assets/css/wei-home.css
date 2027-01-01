@@ -171,3 +171,12 @@ body:has(.vl-home) .masthead__menu a{font-family:"Source Sans 3",Arial,sans-seri
 /* Eight products, two balanced rows on desktop. */
 @media(min-width:801px){.vl-product-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .vl-home .vl-product figcaption .vl-product-note{display:block;font:400 14px/1.4 "Source Sans 3",Arial,sans-serif;color:var(--muted);margin-top:2px}
+
+/* Enterprise deployment case, separate from consumer product imagery. */
+.vl-enterprise-case{margin-top:30px;padding:22px 0 0;border-top:1px solid var(--rule);max-width:100%}
+.vl-enterprise-kicker{font:550 13px/1.5 "Source Sans 3",Arial,sans-serif;letter-spacing:.07em;color:var(--muted);margin-bottom:6px}
+.vl-home .vl-enterprise-case h3{font-size:25px;font-weight:600;margin:0 0 10px}
+.vl-home .vl-enterprise-case p{font-size:18px;line-height:1.6;color:var(--muted);margin-bottom:9px;max-width:100%}
+.vl-enterprise-links{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:12px;font:550 15px/1.5 "Source Sans 3",Arial,sans-serif}
+.vl-enterprise-links a{text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
+@media(max-width:600px){.vl-home .vl-enterprise-case h3{font-size:23px}.vl-home .vl-enterprise-case p{font-size:16px}.vl-enterprise-case{margin-top:24px;padding-top:17px}}

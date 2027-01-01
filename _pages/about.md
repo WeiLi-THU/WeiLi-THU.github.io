@@ -76,6 +76,13 @@ redirect_from:
 <figure class="vl-product"><a class="vl-product-media" href="https://consumer.huawei.com/uk/tablets/matepad-pro-12-2-2024/" aria-label="Official HUAWEI MatePad Pro product page"><img src="/images/industry/gopaint.jpg" alt="Huawei promotional image of an artist using GoPaint on a MatePad Pro" loading="lazy" decoding="async"></a><figcaption><a href="https://consumer.huawei.com/cn/mobileservices/gopaint/">HUAWEI MatePad Pro · GoPaint <span aria-hidden="true">↗</span></a></figcaption></figure>
 </div>
 <p class="vl-source">Product images courtesy of Huawei. Links lead to official public product, launch and application pages.</p>
+<article class="vl-enterprise-case" aria-labelledby="vl-smart-port-title" id="smart-port">
+<div class="vl-enterprise-kicker">ENTERPRISE AI · COMMERCIAL DEPLOYMENT</div>
+<h3 id="vl-smart-port-title">Smart Customs &amp; Land Ports</h3>
+<p>I led the optimization and iterative delivery of two computer vision capabilities for Huawei's 5G-enabled smart customs inspection solution: fine-grained trademark detection and matching, and hazardous-goods label recognition. Through customer-driven refinement, our team improved recognition accuracy and efficiency under real-world operating conditions.</p>
+<p>The technologies were deployed at multiple customs ports in China and overseas, supporting more efficient cargo inspection and demonstrating the practical value of AI in international trade and logistics.</p>
+<div class="vl-enterprise-links"><a href="https://e.huawei.com/en/industries/customs-and-port">Huawei Smart Land Port Solution ↗</a><a href="https://e.huawei.com/cn/news/ebg/2022/huawei-smart-harbour-smart-port">Official solution launch ↗</a></div>
+</article>
 </section>
 
 <section id="selected-publications" class="vl-section">
