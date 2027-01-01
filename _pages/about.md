@@ -11,7 +11,7 @@ redirect_from:
   - /about.html
 ---
 
-<link rel="stylesheet" href="/assets/css/wei-home.css?v=20270101-readership">
+<link rel="stylesheet" href="/assets/css/wei-home.css?v=20270101-outline">
 
 <div class="vl-home" id="about">
 
@@ -359,12 +359,19 @@ redirect_from:
 <section id="visitors" class="vl-section vl-visitors" aria-labelledby="vl-visitors-title">
 <div class="vl-visitor-summary">
 <h2 id="vl-visitors-title">Global Readership</h2>
-<div class="vl-visitor-metric"><strong id="vl-visitor-total">572</strong><span>Estimated cumulative visitors</span></div>
+<div class="vl-visitor-metric"><strong id="vl-visitor-total">573</strong><span>Estimated cumulative visitors</span></div>
 <p class="vl-visitor-meta">Includes 572 previously recorded visitors and subsequent daily-deduplicated counts. <span id="vl-visitor-updated">Updated 1 Jan 2027 (UTC)</span>.</p>
-<p class="vl-visitor-meta">The map reflects IP-derived countries and regions recorded since January 2027; earlier locations are unavailable. Counts are approximate, not verified individual identities.</p>
+<p class="vl-visitor-meta">The map shows approximate country or region-level visitor locations recorded since January 2027; historical geographic data is unavailable.</p>
 <p class="vl-visitor-meta"><a href="https://s05.flagcounter.com/countries/KAoL/" rel="noopener noreferrer">Country breakdown ↗</a> · <a href="https://s05.flagcounter.com/more30/KAoL/" rel="noopener noreferrer">Traffic history ↗</a> · <a href="https://s05.flagcounter.com/privacy.html" rel="noopener noreferrer">Analytics privacy</a></p>
 </div>
-<figure class="vl-visitor-widget"><a href="https://s05.flagcounter.com/gmap/KAoL/" rel="noopener noreferrer"><img src="https://s05.flagcounter.com/map/KAoL/size_l/txt_000000/border_FFFFFF/pageviews_1/viewers_3/flags_1/" alt="World map of visitor countries and regions, pageviews and geographic reach since January 2027" width="800" height="375" decoding="async" referrerpolicy="no-referrer"></a><figcaption>Visitor locations · click for interactive map</figcaption></figure>
+<figure class="vl-visitor-widget">
+<a class="vl-map-link" href="https://s05.flagcounter.com/gmap/KAoL/" rel="noopener noreferrer" aria-label="Open interactive visitor map">
+<svg class="vl-world-map" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="World outline with dots indicating visitor countries or regions">
+<image href="/images/world-outline.svg" width="800" height="400"/>
+<g id="vl-visitor-markers"><circle class="vl-vis-map-marker" cx="624.91" cy="196.01" r="8.1"><title>Singapore: 5 visits</title></circle></g>
+</svg></a>
+<figcaption><span><span id="vl-map-summary">1 country or region · 5 tracked visits</span><br>Map: <a href="https://www.naturalearthdata.com/">Natural Earth</a> · <a href="https://s05.flagcounter.com/gmap/KAoL/" rel="noopener noreferrer">Interactive map ↗</a></span><a class="vl-pageview-counter" href="https://s05.flagcounter.com/more30/KAoL/" rel="noopener noreferrer"><img src="https://s05.flagcounter.com/mini/KAoL/bg_FFFFFF/txt_000000/border_FFFFFF/flags_0/" alt="Current tracked pageviews" width="160" height="20" decoding="async" referrerpolicy="no-referrer"></a></figcaption>
+</figure>
 </section>
-<script src="/assets/js/visitor-stats.js?v=20270101" defer></script>
+<script src="/assets/js/visitor-stats.js?v=20270101-outline" defer></script>
 </div>
