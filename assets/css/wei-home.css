@@ -167,3 +167,7 @@ body:has(.vl-home) .masthead__menu a{font-family:"Source Sans 3",Arial,sans-seri
 .vl-product-feature p{color:var(--muted);font-size:17px;line-height:1.5;margin-bottom:6px}
 .vl-product-feature figcaption a{font:550 16px/1.5 "Source Sans 3",Arial,sans-serif}
 @media(max-width:600px){.vl-industry-areas{grid-template-columns:1fr;gap:14px}.vl-home .vl-industry-areas h3{font-size:21px}.vl-industry-areas p{font-size:16px}.vl-industry-heading{flex-wrap:wrap;gap:4px}.vl-product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 10px}.vl-home .vl-product figcaption{font-size:14px}.vl-home .vl-product-feature{grid-template-columns:1fr;gap:10px}.vl-home .vl-product-feature .vl-product-media{max-width:420px}.vl-home .vl-product-feature h3{font-size:21px}}
+
+/* Eight products, two balanced rows on desktop. */
+@media(min-width:801px){.vl-product-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.vl-home .vl-product figcaption .vl-product-note{display:block;font:400 14px/1.4 "Source Sans 3",Arial,sans-serif;color:var(--muted);margin-top:2px}
