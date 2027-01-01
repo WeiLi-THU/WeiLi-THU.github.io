@@ -213,3 +213,7 @@ html[data-theme="dark"] .vl-vis-map-marker{fill:#e88737;stroke:#222}
 /* Footer and supplemental navigation text remain readable at ordinary zoom. */
 body:has(.vl-home) .page__footer-copyright{font-size:14px;line-height:1.55}
 body:has(.vl-home) .page__footer-follow{font-size:15px}
+
+/* Spotlight distinction only; keep the conference name monochrome. */
+.vl-home .vl-spotlight{color:#b42324;font-weight:750}
+html[data-theme="dark"] .vl-home .vl-spotlight{color:#ff8181}

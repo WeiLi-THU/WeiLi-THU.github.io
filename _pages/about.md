@@ -11,7 +11,7 @@ redirect_from:
   - /about.html
 ---
 
-<link rel="stylesheet" href="/assets/css/wei-home.css?v=20270101-larger">
+<link rel="stylesheet" href="/assets/css/wei-home.css?v=20270101-spotlight">
 
 <div class="vl-home" id="about">
 
@@ -227,7 +227,7 @@ redirect_from:
 <article id="paper-cbq" class="vl-paper vl-paper-compact">
 <div class="vl-paper-image"><img src="/images/cbq.png" alt="CBQ Teaser" loading="lazy" decoding="async"></div>
 <div class="vl-paper-content">
-<div class="vl-paper-meta"><span class="vl-venue vl-spotlight">ICLR 2025 · Spotlight</span><span class="vl-category">Efficient foundation models</span></div>
+<div class="vl-paper-meta"><span class="vl-venue">ICLR 2025 · <span class="vl-spotlight">Spotlight</span></span><span class="vl-category">Efficient foundation models</span></div>
 <h3>CBQ: Cross-Block Quantization for Large Language Models</h3>
 <p class="vl-authors">Xin Ding, Xiaoyu Liu, Zhijun Tu, Yun Zhang, <strong>Wei Li</strong>, Jie Hu, Hanting Chen, Yehui Tang, Zhiwei Xiong, Baoqun Yin, Yunhe Wang</p>
 
@@ -244,7 +244,7 @@ redirect_from:
 <article id="paper-mipkd" class="vl-paper vl-paper-compact">
 <div class="vl-paper-image"><img src="/images/mipkd.png" alt="MiPKD Teaser for Image Super-Resolution" loading="lazy" decoding="async"></div>
 <div class="vl-paper-content">
-<div class="vl-paper-meta"><span class="vl-venue vl-spotlight">ICLR 2025 · Spotlight</span><span class="vl-category">On-device intelligence</span></div>
+<div class="vl-paper-meta"><span class="vl-venue">ICLR 2025 · <span class="vl-spotlight">Spotlight</span></span><span class="vl-category">On-device intelligence</span></div>
 <h3>Knowledge distillation with multi-granularity mixture of priors for image super-resolution</h3>
 <p class="vl-authors">Simiao Li, Yun Zhang, <strong>Wei Li</strong>, Hanting Chen, Wenjia Wang, Bingyi Jing, Shaohui Lin, Jie Hu</p>
 <p class="vl-role">Project leader · Co-first author</p>
