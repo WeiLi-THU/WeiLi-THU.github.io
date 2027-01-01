@@ -355,4 +355,9 @@ redirect_from:
 </section>
 
 <section id="join" class="vl-section vl-join"><div><h2>Let's build useful AI.</h2><p>We are seeking talented, self-motivated research interns interested in multimodal generation, reinforcement learning and efficient generative AI. Join us to explore challenging problems, build practical technology and publish impactful research.</p></div><a class="vl-primary" href="mailto:l-w16@tsinghua.org.cn">Contact me by email ↗</a></section>
+
+<section id="visitors" class="vl-section vl-visitors" aria-labelledby="vl-visitors-title">
+<div class="vl-visitor-summary"><h2 id="vl-visitors-title">Visitor Statistics</h2><p>Pageviews and geographic distribution of daily-deduplicated visitors.</p><p class="vl-visitor-meta">Tracking since January 2027. Counts are approximate and based on IP-derived country or region, not individual identity.<br><a href="https://s05.flagcounter.com/more/KAoL/" rel="noopener noreferrer">View traffic history &amp; visitor statistics ↗</a> · <a href="https://s05.flagcounter.com/privacy.html" rel="noopener noreferrer">Analytics privacy</a></p></div>
+<div class="vl-visitor-widget"><a href="https://s05.flagcounter.com/countries/KAoL/" rel="noopener noreferrer"><img src="https://s05.flagcounter.com/count2/KAoL/bg_FFFFFF/txt_000000/border_FFFFFF/columns_3/maxflags_12/viewers_0/labels_1/pageviews_1/flags_1/percent_0/" alt="Visitor counts by country or region, total pageviews, and number of countries or regions" decoding="async" referrerpolicy="no-referrer"></a></div>
+</section>
 </div>
