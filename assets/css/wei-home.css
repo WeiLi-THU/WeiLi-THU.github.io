@@ -1,5 +1,5 @@
 /* Editorial academic layout, scoped to the homepage. */
-.vl-home{--ink:#202520;--muted:#525950;--link:#284e73;--rule:#d8dad5;--subtle:#f6f7f4;--paper:#fff;max-width:1040px;margin:0 auto;font-family:Georgia,"Times New Roman",serif;font-size:17px;line-height:1.67;color:var(--ink);overflow-wrap:anywhere}
+.vl-home{--ink:#202520;--muted:#525950;--link:#284e73;--rule:#d8dad5;--subtle:#f6f7f4;--paper:#fff;max-width:1040px;margin:0 auto;font-family:Georgia,"Times New Roman",serif;font-size:19px;line-height:1.67;color:var(--ink);overflow-wrap:anywhere}
 html[data-theme="dark"] .vl-home{--ink:#e9ece9;--muted:#c6cbc4;--link:#a9c9e7;--rule:#626b66;--subtle:#3a423e;--paper:#333a35}
 .vl-home *,.vl-home *::before,.vl-home *::after{box-sizing:border-box}
 .vl-home a{color:var(--link);text-decoration:none}
@@ -12,200 +12,204 @@ body:has(.vl-home) .page__footer{position:static;float:none;clear:both;margin-to
 body:has(.vl-home) .masthead{border-bottom:1px solid var(--global-border-color)}
 body:has(.vl-home) .masthead__menu a{font-size:.86em}
 .vl-hero{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:48px;align-items:center;padding:8px 0 23px}
-.vl-home .vl-hero h1{font-size:50px;letter-spacing:-.045em;font-weight:500;margin-bottom:11px}
+.vl-home .vl-hero h1{font-size:55px;letter-spacing:-.045em;font-weight:500;margin-bottom:11px}
 .vl-hero h1 span{font-family:"Noto Serif SC","Songti SC","SimSun",serif;font-size:.48em;font-weight:400;letter-spacing:.04em;color:var(--muted);white-space:nowrap}
-.vl-home .vl-position{font-size:19px;line-height:1.45;font-weight:500}
+.vl-home .vl-position{font-size:21px;line-height:1.45;font-weight:500}
 .vl-position strong{font-weight:600}
-.vl-home .vl-affiliation{color:var(--muted);font-size:15px;margin:8px 0 17px}
-.vl-home .vl-lead{max-width:730px;font-size:17px;line-height:1.66}
-.vl-link-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px;margin-top:15px;font:600 13px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.vl-home .vl-affiliation{color:var(--muted);font-size:18px;margin:8px 0 17px}
+.vl-home .vl-lead{max-width:730px;font-size:19px;line-height:1.66}
+.vl-link-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px;margin-top:15px;font:600 15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
 .vl-link-row a{text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
 .vl-photo-panel{justify-self:end;width:180px;max-width:100%}
 .vl-photo-panel img{display:block;width:180px;height:200px;object-fit:cover;border:1px solid var(--rule);border-radius:2px;box-shadow:none}
 .vl-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--rule);padding:11px 0}
 .vl-stats>div{padding:0 14px;text-align:center;border-right:1px solid var(--rule)}
 .vl-stats>div:last-child{border-right:0}
-.vl-stats strong{display:block;font-size:22px;font-weight:600;font-variant-numeric:lining-nums tabular-nums;line-height:1.25}
-.vl-stats span{font:12px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--muted)}
-.vl-home .vl-stat-note{font:11px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--muted);text-align:right;margin:7px 0 0}
+.vl-stats strong{display:block;font-size:24px;font-weight:600;font-variant-numeric:lining-nums tabular-nums;line-height:1.25}
+.vl-stats span{font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--muted)}
+.vl-home .vl-stat-note{font:13px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--muted);text-align:right;margin:7px 0 0}
 .vl-section{margin-top:40px}
 .vl-section-title{display:flex;align-items:baseline;justify-content:space-between;gap:15px;border-bottom:1px solid var(--rule);padding-bottom:9px;margin-bottom:16px}
-.vl-home .vl-section-title h2,.vl-home .vl-join h2{font-size:28px;font-weight:500}
-.vl-section-link{font:13px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.vl-home .vl-section-title h2,.vl-home .vl-join h2{font-size:31px;font-weight:500}
+.vl-section-link{font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
 .vl-news{list-style:none;margin:0!important;padding:0!important}
-.vl-news li{display:grid;grid-template-columns:83px minmax(0,1fr);gap:13px;padding:7px 0;font-size:15px;line-height:1.6}
-.vl-news time{font:600 12px/1.95 system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums;color:var(--muted)}
-.vl-news-archive{font:13px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--link);margin-top:10px}
+.vl-news li{display:grid;grid-template-columns:83px minmax(0,1fr);gap:13px;padding:7px 0;font-size:18px;line-height:1.6}
+.vl-news time{font:600 14px/1.95 system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums;color:var(--muted)}
+.vl-news-archive{font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--link);margin-top:10px}
 .vl-news-archive summary{cursor:pointer}
 .vl-news-archive .vl-news{color:var(--ink);font-family:Georgia,"Times New Roman",serif}
 .vl-research-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px}
 .vl-research-grid article{padding:0 20px 0 0;border-right:1px solid var(--rule);display:flex;flex-direction:column}
 .vl-research-grid article:last-child{border:0;padding-right:0}
-.vl-home .vl-research-grid h3{font-size:20px;margin-bottom:7px}
-.vl-research-grid p{font-size:15px;line-height:1.65;color:var(--muted)}
-.vl-topic-links{display:flex;flex-wrap:wrap;gap:7px 12px;font:600 12px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;margin-top:auto;padding-top:12px}
+.vl-home .vl-research-grid h3{font-size:22px;margin-bottom:7px}
+.vl-research-grid p{font-size:18px;line-height:1.65;color:var(--muted)}
+.vl-topic-links{display:flex;flex-wrap:wrap;gap:7px 12px;font:600 14px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;margin-top:auto;padding-top:12px}
 .vl-feature-grid,.vl-more-papers{display:grid;grid-template-columns:1fr;gap:0}
 .vl-paper{display:grid;grid-template-columns:220px minmax(0,1fr);gap:22px;padding:20px 0;min-width:0;border-bottom:1px solid var(--rule);align-items:start}
 .vl-paper:first-child{padding-top:4px}
 .vl-paper.vl-no-media{grid-template-columns:1fr;gap:0}
 .vl-paper-image{width:100%;height:127px;border:1px solid var(--rule);padding:5px;background:#fff;display:flex;align-items:center;justify-content:center}
 .vl-paper-image img{display:block;max-width:100%;max-height:100%;width:100%;height:100%;object-fit:contain}
-.vl-paper-content{min-width:0;font-size:14px}
-.vl-paper-meta{display:flex;gap:10px;flex-wrap:wrap;align-items:baseline;margin-bottom:5px;font:12px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.vl-paper-content{min-width:0;font-size:16px}
+.vl-paper-meta{display:flex;gap:10px;flex-wrap:wrap;align-items:baseline;margin-bottom:5px;font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
 .vl-venue{font-weight:650;color:var(--link)}
 .vl-spotlight{font-weight:750}
-.vl-category{font-size:11px;color:var(--muted);border-left:1px solid var(--rule);padding-left:10px}
-.vl-home .vl-paper h3{font-size:19px;font-weight:600;line-height:1.3;margin:0 0 7px}
-.vl-home .vl-authors{color:var(--muted);line-height:1.55;font-size:13px;margin-bottom:3px}
+.vl-category{font-size:13px;color:var(--muted);border-left:1px solid var(--rule);padding-left:10px}
+.vl-home .vl-paper h3{font-size:21px;font-weight:600;line-height:1.3;margin:0 0 7px}
+.vl-home .vl-authors{color:var(--muted);line-height:1.55;font-size:15px;margin-bottom:3px}
 .vl-authors strong{color:var(--ink)}
-.vl-home .vl-role{font:11px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--muted);margin:3px 0 5px}
-.vl-home .vl-description{font-size:14px;margin:5px 0 7px;color:var(--muted);line-height:1.55}
-.vl-paper-links{display:inline-flex;flex-wrap:wrap;gap:10px;font:600 12px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;margin-right:10px}
-.vl-bib{display:inline;font:12px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+.vl-home .vl-role{font:13px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--muted);margin:3px 0 5px}
+.vl-home .vl-description{font-size:16px;margin:5px 0 7px;color:var(--muted);line-height:1.55}
+.vl-paper-links{display:inline-flex;flex-wrap:wrap;gap:10px;font:600 14px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;margin-right:10px}
+.vl-bib{display:inline;font:14px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
 .vl-bib summary{display:inline-block;cursor:pointer;color:var(--link);font-weight:600}
 .vl-bib summary:hover{text-decoration:underline}
 .vl-bib summary::after{content:" +"}
 .vl-bib[open] summary::after{content:" −"}
-.vl-bib pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--subtle);border:1px solid var(--rule);padding:10px;margin:10px 0 0;font-size:11px;color:var(--ink);line-height:1.5}
+.vl-bib pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--subtle);border:1px solid var(--rule);padding:10px;margin:10px 0 0;font-size:13px;color:var(--ink);line-height:1.5}
 .vl-bib code{background:transparent;color:inherit}
 .vl-subhead{margin:24px 0 13px}
-.vl-home .vl-subhead h3{font-size:21px;font-weight:500}
+.vl-home .vl-subhead h3{font-size:23px;font-weight:500}
 .vl-home .vl-impact-intro{margin-bottom:15px;max-width:100%;color:var(--muted)}
 .vl-impact-grid,.vl-profile-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}
 .vl-impact-grid article,.vl-profile-grid>div{padding-right:24px;border-right:1px solid var(--rule)}
 .vl-impact-grid article:last-child,.vl-profile-grid>div:last-child{border:0;padding-right:0}
-.vl-impact-tag{font:600 11px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.045em;color:var(--muted)}
-.vl-home .vl-impact-grid h3,.vl-home .vl-profile-grid h3{font-size:21px;margin:7px 0 10px}
-.vl-impact-grid p,.vl-profile-grid p,.vl-profile-grid li{color:var(--muted);font-size:15px;margin-bottom:10px}
-.vl-impact-grid a{font-size:14px}
-.vl-home .vl-source{margin:13px 0 0;font:12px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--muted)}
+.vl-impact-tag{font:600 13px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.045em;color:var(--muted)}
+.vl-home .vl-impact-grid h3,.vl-home .vl-profile-grid h3{font-size:23px;margin:7px 0 10px}
+.vl-impact-grid p,.vl-profile-grid p,.vl-profile-grid li{color:var(--muted);font-size:18px;margin-bottom:10px}
+.vl-impact-grid a{font-size:16px}
+.vl-home .vl-source{margin:13px 0 0;font:14px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--muted)}
 .vl-profile-grid ul{margin:0 0 12px;padding-left:20px}
 .vl-join{display:flex;align-items:baseline;justify-content:space-between;gap:25px;padding:17px 0 22px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin-bottom:24px}
-.vl-join p{font-size:15px;line-height:1.7;margin-top:8px;color:var(--muted);max-width:760px}
-.vl-join a{font:650 13px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;white-space:nowrap}
+.vl-join p{font-size:18px;line-height:1.7;margin-top:8px;color:var(--muted);max-width:760px}
+.vl-join a{font:650 15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;white-space:nowrap}
 @media (max-width:800px){.vl-hero{grid-template-columns:minmax(0,1fr) 150px;gap:24px}.vl-photo-panel{width:145px}.vl-photo-panel img{width:145px;height:165px}.vl-research-grid{gap:15px}.vl-research-grid article{padding-right:12px}.vl-paper{grid-template-columns:175px minmax(0,1fr);gap:16px}.vl-paper-image{height:110px}}
-@media (max-width:600px){.vl-home{font-size:16px}.vl-hero{grid-template-columns:minmax(0,1fr) 100px;gap:12px;align-items:start;padding-top:2px}.vl-home .vl-hero h1{font-size:37px}.vl-home .vl-position{font-size:16px}.vl-home .vl-affiliation{font-size:13px}.vl-home .vl-lead{font-size:15px}.vl-photo-panel{width:96px;padding-top:4px}.vl-photo-panel img{width:96px;height:116px}.vl-link-row{gap:7px 11px;font-size:12px}.vl-stats{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:13px}.vl-stats>div:nth-child(2){border-right:0}.vl-home .vl-stat-note{text-align:left;font-size:10px}.vl-section{margin-top:30px}.vl-home .vl-section-title h2,.vl-home .vl-join h2{font-size:25px}.vl-section-title{flex-wrap:wrap}.vl-research-grid,.vl-impact-grid,.vl-profile-grid{grid-template-columns:1fr;gap:14px}.vl-research-grid article,.vl-impact-grid article,.vl-profile-grid>div{border-right:0;padding-right:0;padding-bottom:12px;border-bottom:1px solid var(--rule)}.vl-research-grid article:last-child,.vl-impact-grid article:last-child,.vl-profile-grid>div:last-child{border:0;padding-bottom:0}.vl-paper{grid-template-columns:1fr;gap:10px;padding:15px 0}.vl-paper-image{max-width:270px;height:130px}.vl-news li{grid-template-columns:65px 1fr;gap:7px;font-size:14px}.vl-news time{font-size:11px}.vl-join{flex-direction:column;gap:10px}.vl-category{font-size:10px}}
+@media (max-width:600px){.vl-home{font-size:18px}.vl-hero{grid-template-columns:minmax(0,1fr) 100px;gap:12px;align-items:start;padding-top:2px}.vl-home .vl-hero h1{font-size:41px}.vl-home .vl-position{font-size:18px}.vl-home .vl-affiliation{font-size:15px}.vl-home .vl-lead{font-size:18px}.vl-photo-panel{width:96px;padding-top:4px}.vl-photo-panel img{width:96px;height:116px}.vl-link-row{gap:7px 11px;font-size:14px}.vl-stats{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:13px}.vl-stats>div:nth-child(2){border-right:0}.vl-home .vl-stat-note{text-align:left;font-size:12px}.vl-section{margin-top:30px}.vl-home .vl-section-title h2,.vl-home .vl-join h2{font-size:28px}.vl-section-title{flex-wrap:wrap}.vl-research-grid,.vl-impact-grid,.vl-profile-grid{grid-template-columns:1fr;gap:14px}.vl-research-grid article,.vl-impact-grid article,.vl-profile-grid>div{border-right:0;padding-right:0;padding-bottom:12px;border-bottom:1px solid var(--rule)}.vl-research-grid article:last-child,.vl-impact-grid article:last-child,.vl-profile-grid>div:last-child{border:0;padding-bottom:0}.vl-paper{grid-template-columns:1fr;gap:10px;padding:15px 0}.vl-paper-image{max-width:270px;height:130px}.vl-news li{grid-template-columns:65px 1fr;gap:7px;font-size:16px}.vl-news time{font-size:13px}.vl-join{flex-direction:column;gap:10px}.vl-category{font-size:12px}}
 @media(prefers-reduced-motion:reduce){#main:has(.vl-home){animation:none!important}}
 
 /* Monochrome editorial refinement. Self-hosted typefaces under SIL OFL. */
 @font-face{font-family:"Source Serif 4";src:url("/assets/fonts/source-serif-4.woff2") format("woff2");font-style:normal;font-weight:200 900;font-display:swap}
 @font-face{font-family:"Source Sans 3";src:url("/assets/fonts/source-sans-3.woff2") format("woff2");font-style:normal;font-weight:200 900;font-display:swap}
-.vl-home{--ink:#171717;--muted:#444444;--link:#222222;--rule:#d6d6d6;--subtle:#f6f6f6;--paper:#fff;font-family:"Source Serif 4",Georgia,serif;font-size:19px;line-height:1.6;max-width:1060px}
+.vl-home{--ink:#171717;--muted:#444444;--link:#222222;--rule:#d6d6d6;--subtle:#f6f6f6;--paper:#fff;font-family:"Source Serif 4",Georgia,serif;font-size:21px;line-height:1.6;max-width:1060px}
 html[data-theme="dark"] .vl-home{--ink:#eeeeee;--muted:#d4d4d4;--link:#eeeeee;--rule:#666;--subtle:#3b3b3b;--paper:#303030}
 .vl-home h1,.vl-home h2,.vl-home h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;letter-spacing:-.025em}
-body:has(.vl-home) .masthead__menu a{font-family:"Source Sans 3",Arial,sans-serif;font-weight:500;font-size:16px;color:var(--global-text-color)}
+body:has(.vl-home) .masthead__menu a{font-family:"Source Sans 3",Arial,sans-serif;font-weight:500;font-size:18px;color:var(--global-text-color)}
 .vl-hero{grid-template-columns:minmax(0,1fr) 175px;gap:44px;padding:10px 0 25px}
-.vl-home .vl-hero h1{font-size:58px;font-weight:600;line-height:1.1;letter-spacing:-.04em;margin-bottom:15px}
-.vl-home .vl-position{font-size:21px;line-height:1.35;font-weight:500}
+.vl-home .vl-hero h1{font-size:64px;font-weight:600;line-height:1.1;letter-spacing:-.04em;margin-bottom:15px}
+.vl-home .vl-position{font-size:23px;line-height:1.35;font-weight:500}
 .vl-position strong{font-weight:600}
-.vl-home .vl-affiliation{font-family:"Source Sans 3",Arial,sans-serif;font-size:16px;margin:7px 0 15px}
-.vl-home .vl-lead{font-size:19px;line-height:1.6;max-width:780px}
+.vl-home .vl-affiliation{font-family:"Source Sans 3",Arial,sans-serif;font-size:18px;margin:7px 0 15px}
+.vl-home .vl-lead{font-size:21px;line-height:1.6;max-width:780px}
 .vl-photo-panel{width:174px}
 .vl-photo-panel img{width:174px;height:195px}
-.vl-link-row{font-family:"Source Sans 3",Arial,sans-serif;font-size:16px;font-weight:550;gap:8px 23px;margin-top:15px}
+.vl-link-row{font-family:"Source Sans 3",Arial,sans-serif;font-size:18px;font-weight:550;gap:8px 23px;margin-top:15px}
 .vl-link-row a{color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--muted)}
 .vl-stats{padding:14px 0}
-.vl-stats strong{font-size:29px;font-weight:650;font-family:"Source Serif 4",Georgia,serif;line-height:1.2}
-.vl-stats span{font-family:"Source Sans 3",Arial,sans-serif;font-size:15px;font-weight:450}
-.vl-home .vl-stat-note{font-family:"Source Sans 3",Arial,sans-serif;font-size:13px}
+.vl-stats strong{font-size:32px;font-weight:650;font-family:"Source Serif 4",Georgia,serif;line-height:1.2}
+.vl-stats span{font-family:"Source Sans 3",Arial,sans-serif;font-size:18px;font-weight:450}
+.vl-home .vl-stat-note{font-family:"Source Sans 3",Arial,sans-serif;font-size:15px}
 .vl-section{margin-top:39px}
 .vl-section-title{padding-bottom:9px;margin-bottom:17px}
-.vl-home .vl-section-title h2,.vl-home .vl-join h2{font-family:"Source Serif 4",Georgia,serif;font-size:33px;font-weight:600}
-.vl-section-link{font:500 15px/1.5 "Source Sans 3",Arial,sans-serif;text-decoration:underline!important;text-underline-offset:3px}
-.vl-news li{grid-template-columns:95px minmax(0,1fr);gap:16px;padding:7px 0;font-size:17px;line-height:1.55}
-.vl-news time{font:550 15px/1.75 "Source Sans 3",Arial,sans-serif;color:var(--ink)}
+.vl-home .vl-section-title h2,.vl-home .vl-join h2{font-family:"Source Serif 4",Georgia,serif;font-size:36px;font-weight:600}
+.vl-section-link{font:500 18px/1.5 "Source Sans 3",Arial,sans-serif;text-decoration:underline!important;text-underline-offset:3px}
+.vl-news li{grid-template-columns:95px minmax(0,1fr);gap:16px;padding:7px 0;font-size:19px;line-height:1.55}
+.vl-news time{font:550 18px/1.75 "Source Sans 3",Arial,sans-serif;color:var(--ink)}
 .vl-news a,.vl-topic-links a,.vl-impact-grid a,.vl-source a,.vl-profile-grid a{color:var(--ink);text-decoration:underline;text-decoration-color:#a1a1a1;text-underline-offset:2px}
-.vl-news-archive{font:500 15px/1.55 "Source Sans 3",Arial,sans-serif;color:var(--ink)}
+.vl-news-archive{font:500 18px/1.55 "Source Sans 3",Arial,sans-serif;color:var(--ink)}
 .vl-news-archive .vl-news{font-family:"Source Serif 4",Georgia,serif}
-.vl-home .vl-research-grid h3{font-family:"Source Serif 4",Georgia,serif;font-size:23px;font-weight:600}
-.vl-research-grid p{font-size:17px;line-height:1.55}
-.vl-topic-links{font:550 15px/1.5 "Source Sans 3",Arial,sans-serif}
+.vl-home .vl-research-grid h3{font-family:"Source Serif 4",Georgia,serif;font-size:25px;font-weight:600}
+.vl-research-grid p{font-size:19px;line-height:1.55}
+.vl-topic-links{font:550 18px/1.5 "Source Sans 3",Arial,sans-serif}
 .vl-paper{grid-template-columns:230px minmax(0,1fr);gap:24px;padding:22px 0;align-items:start}
 .vl-paper-image{height:140px}
-.vl-paper-content{font-size:16px}
-.vl-paper-meta{font:500 14px/1.45 "Source Sans 3",Arial,sans-serif;margin-bottom:6px}
+.vl-paper-content{font-size:18px}
+.vl-paper-meta{font:500 16px/1.45 "Source Sans 3",Arial,sans-serif;margin-bottom:6px}
 .vl-venue{font-weight:650;color:var(--ink)}
-.vl-category{font-size:13px;color:var(--muted)}
-.vl-home .vl-paper h3{font-family:"Source Serif 4",Georgia,serif;font-size:22px;font-weight:650;letter-spacing:-.015em;line-height:1.29;margin-bottom:7px}
-.vl-home .vl-authors{font:400 16px/1.5 "Source Sans 3",Arial,sans-serif;color:var(--muted);margin-bottom:4px}
+.vl-category{font-size:15px;color:var(--muted)}
+.vl-home .vl-paper h3{font-family:"Source Serif 4",Georgia,serif;font-size:24px;font-weight:650;letter-spacing:-.015em;line-height:1.29;margin-bottom:7px}
+.vl-home .vl-authors{font:400 18px/1.5 "Source Sans 3",Arial,sans-serif;color:var(--muted);margin-bottom:4px}
 .vl-authors strong{font-weight:700}
-.vl-home .vl-role{font:500 14px/1.45 "Source Sans 3",Arial,sans-serif;color:var(--muted);margin:4px 0 5px}
-.vl-home .vl-description{font-size:17px;line-height:1.55;margin:6px 0 8px;color:var(--ink)}
-.vl-paper-links{font:550 15px/1.5 "Source Sans 3",Arial,sans-serif;gap:14px}
+.vl-home .vl-role{font:500 16px/1.45 "Source Sans 3",Arial,sans-serif;color:var(--muted);margin:4px 0 5px}
+.vl-home .vl-description{font-size:19px;line-height:1.55;margin:6px 0 8px;color:var(--ink)}
+.vl-paper-links{font:550 18px/1.5 "Source Sans 3",Arial,sans-serif;gap:14px}
 .vl-paper-links a{color:var(--ink);text-decoration:underline;text-decoration-color:#a1a1a1;text-underline-offset:3px}
-.vl-bib{font:500 15px/1.5 "Source Sans 3",Arial,sans-serif}
+.vl-bib{font:500 18px/1.5 "Source Sans 3",Arial,sans-serif}
 .vl-bib summary{color:var(--ink)}
-.vl-bib pre{font-size:13px}
-.vl-home .vl-subhead h3{font-size:25px;font-weight:600}
-.vl-impact-tag{font:550 13px/1.5 "Source Sans 3",Arial,sans-serif;letter-spacing:.02em;color:var(--muted)}
-.vl-home .vl-impact-grid h3,.vl-home .vl-profile-grid h3{font-size:24px;font-weight:600}
-.vl-impact-grid p,.vl-profile-grid p,.vl-profile-grid li,.vl-join p{font-size:17px;line-height:1.6}
-.vl-impact-grid a{font-size:16px}
-.vl-home .vl-source{font:14px/1.5 "Source Sans 3",Arial,sans-serif}
-.vl-join a{font:600 15px/1.5 "Source Sans 3",Arial,sans-serif;text-decoration:underline}
-@media(max-width:800px){.vl-hero{grid-template-columns:minmax(0,1fr) 145px;gap:27px}.vl-photo-panel{width:145px}.vl-photo-panel img{width:145px;height:170px}.vl-paper{grid-template-columns:190px minmax(0,1fr);gap:17px}.vl-paper-image{height:115px}.vl-home .vl-research-grid h3{font-size:21px}}
-@media(max-width:600px){.vl-home{font-size:17px}.vl-hero{grid-template-columns:minmax(0,1fr) 94px;gap:10px;padding-top:5px}.vl-photo-panel{width:94px}.vl-photo-panel img{width:94px;height:110px}.vl-home .vl-hero h1{font-size:44px}.vl-home .vl-position{font-size:18px}.vl-home .vl-affiliation{font-size:15px}.vl-home .vl-lead{font-size:17px}.vl-link-row{font-size:14px;gap:6px 13px}.vl-stats strong{font-size:25px}.vl-stats span{font-size:14px}.vl-home .vl-stat-note{font-size:12px!important}.vl-section{margin-top:31px}.vl-home .vl-section-title h2,.vl-home .vl-join h2{font-size:29px}.vl-news li{grid-template-columns:74px 1fr;gap:8px;font-size:16px}.vl-news time{font-size:13px}.vl-paper{grid-template-columns:1fr;gap:12px;padding:18px 0}.vl-paper-image{max-width:300px;height:143px}.vl-home .vl-paper h3{font-size:21px}.vl-home .vl-authors{font-size:15px}.vl-home .vl-description,.vl-research-grid p,.vl-impact-grid p,.vl-profile-grid p,.vl-profile-grid li{font-size:16px}.vl-category{font-size:12px}}
+.vl-bib pre{font-size:15px}
+.vl-home .vl-subhead h3{font-size:28px;font-weight:600}
+.vl-impact-tag{font:550 15px/1.5 "Source Sans 3",Arial,sans-serif;letter-spacing:.02em;color:var(--muted)}
+.vl-home .vl-impact-grid h3,.vl-home .vl-profile-grid h3{font-size:26px;font-weight:600}
+.vl-impact-grid p,.vl-profile-grid p,.vl-profile-grid li,.vl-join p{font-size:19px;line-height:1.6}
+.vl-impact-grid a{font-size:18px}
+.vl-home .vl-source{font:16px/1.5 "Source Sans 3",Arial,sans-serif}
+.vl-join a{font:600 18px/1.5 "Source Sans 3",Arial,sans-serif;text-decoration:underline}
+@media(max-width:800px){.vl-hero{grid-template-columns:minmax(0,1fr) 145px;gap:27px}.vl-photo-panel{width:145px}.vl-photo-panel img{width:145px;height:170px}.vl-paper{grid-template-columns:190px minmax(0,1fr);gap:17px}.vl-paper-image{height:115px}.vl-home .vl-research-grid h3{font-size:23px}}
+@media(max-width:600px){.vl-home{font-size:19px}.vl-hero{grid-template-columns:minmax(0,1fr) 94px;gap:10px;padding-top:5px}.vl-photo-panel{width:94px}.vl-photo-panel img{width:94px;height:110px}.vl-home .vl-hero h1{font-size:48px}.vl-home .vl-position{font-size:20px}.vl-home .vl-affiliation{font-size:18px}.vl-home .vl-lead{font-size:19px}.vl-link-row{font-size:16px;gap:6px 13px}.vl-stats strong{font-size:28px}.vl-stats span{font-size:16px}.vl-home .vl-stat-note{font-size:14px!important}.vl-section{margin-top:31px}.vl-home .vl-section-title h2,.vl-home .vl-join h2{font-size:32px}.vl-news li{grid-template-columns:74px 1fr;gap:8px;font-size:18px}.vl-news time{font-size:15px}.vl-paper{grid-template-columns:1fr;gap:12px;padding:18px 0}.vl-paper-image{max-width:300px;height:143px}.vl-home .vl-paper h3{font-size:23px}.vl-home .vl-authors{font-size:18px}.vl-home .vl-description,.vl-research-grid p,.vl-impact-grid p,.vl-profile-grid p,.vl-profile-grid li{font-size:18px}.vl-category{font-size:14px}}
 
 /* Editorial product gallery: public industrial portfolio, separate from papers. */
 .vl-industry-areas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:19px 0 24px}
 .vl-industry-areas>div{border-left:2px solid var(--rule);padding-left:16px}
-.vl-home .vl-industry-areas h3{font-size:22px;line-height:1.3;margin-bottom:5px}
-.vl-industry-areas p{font-size:17px;line-height:1.55;color:var(--muted)}
+.vl-home .vl-industry-areas h3{font-size:24px;line-height:1.3;margin-bottom:5px}
+.vl-industry-areas p{font-size:19px;line-height:1.55;color:var(--muted)}
 .vl-industry-heading{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 12px}
-.vl-home .vl-industry-heading h3{font-size:23px}
-.vl-industry-heading span{font:14px/1.4 "Source Sans 3",Arial,sans-serif;color:var(--muted)}
+.vl-home .vl-industry-heading h3{font-size:25px}
+.vl-industry-heading span{font:16px/1.4 "Source Sans 3",Arial,sans-serif;color:var(--muted)}
 .vl-product-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 18px}
 .vl-home .vl-product,.vl-home .vl-product-feature{margin:0;min-width:0}
 .vl-home .vl-product-media{display:block;aspect-ratio:2/1;width:100%;overflow:hidden;background:#fff;border:1px solid var(--rule)}
 .vl-product-media img{display:block;width:100%;height:100%;object-fit:contain;margin:0}
-.vl-home .vl-product figcaption{font:550 15px/1.4 "Source Sans 3",Arial,sans-serif;color:var(--ink);padding:8px 0 0;text-align:center}
+.vl-home .vl-product figcaption{font:550 18px/1.4 "Source Sans 3",Arial,sans-serif;color:var(--ink);padding:8px 0 0;text-align:center}
 .vl-product figcaption a,.vl-product-feature figcaption a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
 .vl-home .vl-product-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.05fr);gap:20px;align-items:center;margin-top:23px;padding-top:20px;border-top:1px solid var(--rule)}
 .vl-home .vl-product-feature .vl-product-media{aspect-ratio:16/9}
 .vl-home .vl-product-feature figcaption{margin:0;padding:0}
-.vl-home .vl-product-feature h3{font-size:23px;margin-bottom:6px}
-.vl-product-feature p{color:var(--muted);font-size:17px;line-height:1.5;margin-bottom:6px}
-.vl-product-feature figcaption a{font:550 16px/1.5 "Source Sans 3",Arial,sans-serif}
-@media(max-width:600px){.vl-industry-areas{grid-template-columns:1fr;gap:14px}.vl-home .vl-industry-areas h3{font-size:21px}.vl-industry-areas p{font-size:16px}.vl-industry-heading{flex-wrap:wrap;gap:4px}.vl-product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 10px}.vl-home .vl-product figcaption{font-size:14px}.vl-home .vl-product-feature{grid-template-columns:1fr;gap:10px}.vl-home .vl-product-feature .vl-product-media{max-width:420px}.vl-home .vl-product-feature h3{font-size:21px}}
+.vl-home .vl-product-feature h3{font-size:25px;margin-bottom:6px}
+.vl-product-feature p{color:var(--muted);font-size:19px;line-height:1.5;margin-bottom:6px}
+.vl-product-feature figcaption a{font:550 18px/1.5 "Source Sans 3",Arial,sans-serif}
+@media(max-width:600px){.vl-industry-areas{grid-template-columns:1fr;gap:14px}.vl-home .vl-industry-areas h3{font-size:23px}.vl-industry-areas p{font-size:18px}.vl-industry-heading{flex-wrap:wrap;gap:4px}.vl-product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 10px}.vl-home .vl-product figcaption{font-size:16px}.vl-home .vl-product-feature{grid-template-columns:1fr;gap:10px}.vl-home .vl-product-feature .vl-product-media{max-width:420px}.vl-home .vl-product-feature h3{font-size:23px}}
 
 /* Eight products, two balanced rows on desktop. */
 @media(min-width:801px){.vl-product-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.vl-home .vl-product figcaption .vl-product-note{display:block;font:400 14px/1.4 "Source Sans 3",Arial,sans-serif;color:var(--muted);margin-top:2px}
+.vl-home .vl-product figcaption .vl-product-note{display:block;font:400 16px/1.4 "Source Sans 3",Arial,sans-serif;color:var(--muted);margin-top:2px}
 
 /* Enterprise deployment case, separate from consumer product imagery. */
 .vl-enterprise-case{margin-top:30px;padding:22px 0 0;border-top:1px solid var(--rule);max-width:100%}
-.vl-enterprise-kicker{font:550 13px/1.5 "Source Sans 3",Arial,sans-serif;letter-spacing:.07em;color:var(--muted);margin-bottom:6px}
-.vl-home .vl-enterprise-case h3{font-size:25px;font-weight:600;margin:0 0 10px}
-.vl-home .vl-enterprise-case p{font-size:18px;line-height:1.6;color:var(--muted);margin-bottom:9px;max-width:100%}
-.vl-enterprise-links{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:12px;font:550 15px/1.5 "Source Sans 3",Arial,sans-serif}
+.vl-enterprise-kicker{font:550 15px/1.5 "Source Sans 3",Arial,sans-serif;letter-spacing:.07em;color:var(--muted);margin-bottom:6px}
+.vl-home .vl-enterprise-case h3{font-size:28px;font-weight:600;margin:0 0 10px}
+.vl-home .vl-enterprise-case p{font-size:20px;line-height:1.6;color:var(--muted);margin-bottom:9px;max-width:100%}
+.vl-enterprise-links{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:12px;font:550 18px/1.5 "Source Sans 3",Arial,sans-serif}
 .vl-enterprise-links a{text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
-@media(max-width:600px){.vl-home .vl-enterprise-case h3{font-size:23px}.vl-home .vl-enterprise-case p{font-size:16px}.vl-enterprise-case{margin-top:24px;padding-top:17px}}
+@media(max-width:600px){.vl-home .vl-enterprise-case h3{font-size:25px}.vl-home .vl-enterprise-case p{font-size:18px}.vl-enterprise-case{margin-top:24px;padding-top:17px}}
 
 /* Global readership: cumulative history, country-level map. */
 .vl-home .vl-visitors{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.65fr);align-items:center;gap:32px;margin-top:26px;margin-bottom:24px;padding:0 0 12px}
-.vl-home .vl-visitors h2{font-size:25px;font-weight:600;line-height:1.25;margin:0 0 12px}
+.vl-home .vl-visitors h2{font-size:28px;font-weight:600;line-height:1.25;margin:0 0 12px}
 .vl-home .vl-visitor-metric{display:flex;flex-direction:column;line-height:1.15;margin:0 0 15px}
-.vl-visitor-metric strong{font:600 43px/1.1 "Source Serif 4",Georgia,serif;font-variant-numeric:tabular-nums;letter-spacing:-.025em}
-.vl-visitor-metric span{font:550 16px/1.5 "Source Sans 3",Arial,sans-serif;color:var(--muted)}
-.vl-home .vl-visitor-summary .vl-visitor-meta{font:400 14px/1.55 "Source Sans 3",Arial,sans-serif;margin:0 0 9px;color:var(--muted)}
+.vl-visitor-metric strong{font:600 47px/1.1 "Source Serif 4",Georgia,serif;font-variant-numeric:tabular-nums;letter-spacing:-.025em}
+.vl-visitor-metric span{font:550 18px/1.5 "Source Sans 3",Arial,sans-serif;color:var(--muted)}
+.vl-home .vl-visitor-summary .vl-visitor-meta{font:400 16px/1.55 "Source Sans 3",Arial,sans-serif;margin:0 0 9px;color:var(--muted)}
 .vl-visitor-summary a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--rule)}
 .vl-home .vl-visitor-widget{display:block; width:100%; margin:0;min-width:0;text-align:center}
 .vl-visitor-widget .vl-map-link{display:block;width:100%;line-height:0}
 .vl-home .vl-world-map{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:2/1;overflow:visible}
 .vl-vis-map-marker{fill:#e88737;fill-opacity:.95;stroke:white;stroke-width:1.3}
-.vl-home .vl-visitor-widget figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:5px 12px;text-align:left;align-items:center;font:400 13px/1.45 "Source Sans 3",Arial,sans-serif;color:var(--muted);padding-top:8px}
+.vl-home .vl-visitor-widget figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:5px 12px;text-align:left;align-items:center;font:400 15px/1.45 "Source Sans 3",Arial,sans-serif;color:var(--muted);padding-top:8px}
 .vl-home .vl-visitor-widget figcaption a{color:inherit;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
 .vl-home .vl-pageview-counter img{display:block;width:160px;height:20px;margin:0;box-shadow:none!important;border:0!important;border-radius:0!important}
 html[data-theme="dark"] .vl-world-map image{filter:invert(.88)}
 html[data-theme="dark"] .vl-vis-map-marker{fill:#e88737;stroke:#222}
-@media(max-width:650px){.vl-home .vl-visitors{grid-template-columns:1fr;gap:15px}.vl-home .vl-visitors h2{font-size:23px}.vl-visitor-metric strong{font-size:38px}}
+@media(max-width:650px){.vl-home .vl-visitors{grid-template-columns:1fr;gap:15px}.vl-home .vl-visitors h2{font-size:25px}.vl-visitor-metric strong{font-size:42px}}
 
 /* Increase the three compact text groups without changing page hierarchy. */
-.vl-home .vl-link-row{font-size:19px}
-.vl-home .vl-news time{font-size:17px;line-height:1.55}
-.vl-home .vl-topic-links{font-size:18px}
-@media(max-width:600px){.vl-home .vl-link-row{font-size:17px}.vl-home .vl-news time{font-size:15px}.vl-home .vl-topic-links{font-size:17px}}
+.vl-home .vl-link-row{font-size:21px}
+.vl-home .vl-news time{font-size:19px;line-height:1.55}
+.vl-home .vl-topic-links{font-size:20px}
+@media(max-width:600px){.vl-home .vl-link-row{font-size:19px}.vl-home .vl-news time{font-size:18px}.vl-home .vl-topic-links{font-size:19px}}
 
 /* Current affiliation and educational background in the profile header. */
-.vl-home .vl-affiliation{font-size:18px;line-height:1.45}
-@media(max-width:600px){.vl-home .vl-affiliation{font-size:17px}}
+.vl-home .vl-affiliation{font-size:20px;line-height:1.45}
+@media(max-width:600px){.vl-home .vl-affiliation{font-size:19px}}
+
+/* Footer and supplemental navigation text remain readable at ordinary zoom. */
+body:has(.vl-home) .page__footer-copyright{font-size:14px;line-height:1.55}
+body:has(.vl-home) .page__footer-follow{font-size:15px}
