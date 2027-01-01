@@ -11,7 +11,7 @@ redirect_from:
   - /about.html
 ---
 
-<link rel="stylesheet" href="/assets/css/wei-home.css?v=20270102-port-single">
+<link rel="stylesheet" href="/assets/css/wei-home.css?v=20270102-portrait">
 
 <div class="vl-home" id="about">
 

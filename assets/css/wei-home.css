@@ -94,14 +94,14 @@ body:has(.vl-home) .masthead__menu a{font-size:.86em}
 html[data-theme="dark"] .vl-home{--ink:#eeeeee;--muted:#d4d4d4;--link:#eeeeee;--rule:#666;--subtle:#3b3b3b;--paper:#303030}
 .vl-home h1,.vl-home h2,.vl-home h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;letter-spacing:-.025em}
 body:has(.vl-home) .masthead__menu a{font-family:"Source Sans 3",Arial,sans-serif;font-weight:500;font-size:18px;color:var(--global-text-color)}
-.vl-hero{grid-template-columns:minmax(0,1fr) 175px;gap:44px;padding:10px 0 25px}
+.vl-hero{grid-template-columns:minmax(0,1fr) 210px;gap:40px;padding:10px 0 25px}
 .vl-home .vl-hero h1{font-size:64px;font-weight:600;line-height:1.1;letter-spacing:-.04em;margin-bottom:15px}
 .vl-home .vl-position{font-size:23px;line-height:1.35;font-weight:500}
 .vl-position strong{font-weight:600}
 .vl-home .vl-affiliation{font-family:"Source Sans 3",Arial,sans-serif;font-size:18px;margin:7px 0 15px}
 .vl-home .vl-lead{font-size:21px;line-height:1.6;max-width:780px}
-.vl-photo-panel{width:174px}
-.vl-photo-panel img{width:174px;height:195px}
+.vl-photo-panel{width:208px}
+.vl-photo-panel img{width:208px;height:233px}
 .vl-link-row{font-family:"Source Sans 3",Arial,sans-serif;font-size:18px;font-weight:550;gap:8px 23px;margin-top:15px}
 .vl-link-row a{color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--muted)}
 .vl-stats{padding:14px 0}
