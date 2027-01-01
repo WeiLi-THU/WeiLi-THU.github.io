@@ -362,7 +362,7 @@ redirect_from:
 <div class="vl-visitor-summary">
 <h2 id="vl-visitors-title">Global Readership</h2>
 <div class="vl-visitor-metric"><strong id="vl-visitor-total">573</strong><span>Estimated cumulative visitors</span></div>
-<p class="vl-visitor-meta">Includes 572 previously recorded visitors and subsequent daily-deduplicated counts. <span id="vl-visitor-updated">Updated 1 Jan 2027 (UTC)</span>.</p>
+<p class="vl-visitor-meta"><span id="vl-visitor-updated">Updated 1 Jan 2027 (UTC)</span>.</p>
 <p class="vl-visitor-meta">The map shows approximate country or region-level visitor locations recorded since January 2027; historical geographic data is unavailable.</p>
 <p class="vl-visitor-meta"><a href="https://s05.flagcounter.com/countries/KAoL/" rel="noopener noreferrer">Country breakdown ↗</a> · <a href="https://s05.flagcounter.com/more30/KAoL/" rel="noopener noreferrer">Traffic history ↗</a> · <a href="https://s05.flagcounter.com/privacy.html" rel="noopener noreferrer">Analytics privacy</a></p>
 </div>
