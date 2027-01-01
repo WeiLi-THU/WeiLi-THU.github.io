@@ -1,12 +1,12 @@
 {
   "historical": 572,
-  "observed": 11,
+  "observed": 14,
   "cutover": 4,
-  "total": 579,
+  "total": 582,
   "regions": 2,
   "countries": {
-    "SG": 9,
+    "SG": 12,
     "US": 2
   },
-  "updated_at": "2027-01-01T15:12:42+00:00"
+  "updated_at": "2027-01-01T23:55:37+00:00"
 }
