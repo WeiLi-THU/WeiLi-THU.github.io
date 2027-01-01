@@ -11,7 +11,7 @@ redirect_from:
   - /about.html
 ---
 
-<link rel="stylesheet" href="/assets/css/wei-home.css?v=20270102-portrait">
+<link rel="stylesheet" href="/assets/css/wei-home.css?v=20270102-port-expo">
 
 <div class="vl-home" id="about">
 
@@ -85,7 +85,7 @@ redirect_from:
 <div class="vl-enterprise-links"><a href="https://e.huawei.com/en/industries/customs-and-port">Huawei Smart Land Port Solution ↗</a><a href="https://e.huawei.com/cn/news/ebg/2022/huawei-smart-harbour-smart-port">Official solution launch ↗</a></div>
 </div>
 <aside class="vl-enterprise-gallery" aria-label="Public smart customs application imagery">
-<figure><a href="https://www.kunming.cn/news/c/2026-05-25/14043919.shtml"><img src="/images/industry/smart-port-inspection.jpg" alt="Customs officers using a handheld device to inspect cargo labels at Mohan railway port" width="1000" height="750" loading="lazy" decoding="async"></a><figcaption>5G cargo inspection · <a href="https://www.kunming.cn/news/c/2026-05-25/14043919.shtml">Kunming Daily ↗</a></figcaption></figure>
+<figure><a href="https://m.kunming.cn/news/c/2023-08-20/13747072.shtml"><img src="/images/industry/smart-port-expo.jpg" alt="Huawei smart land port technology exhibition at the 2023 China–South Asia Expo" width="750" height="500" loading="lazy" decoding="async"></a><figcaption><a href="https://m.kunming.cn/news/c/2023-08-20/13747072.shtml">China–South Asia Expo 2023 ↗</a> · Smart port showcase</figcaption></figure>
 </aside>
 </div>
 </article>
